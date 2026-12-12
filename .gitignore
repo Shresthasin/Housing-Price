@@ -1,0 +1,11 @@
+venv/
+.venv/
+.ipynb_checkpoints/
+.virtual_documents/
+__pycache__/
+*.pyc
+.env
+.vscode/
+.DS_Store
+data/raw/
+data/ktm_houses.db

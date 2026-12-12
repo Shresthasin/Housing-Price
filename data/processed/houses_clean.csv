@@ -1,0 +1,939 @@
+price,city,neighborhood,land_aana,road_width_ft,road_width_missing,road_type,bedrooms,bathrooms,floors,parking,face
+90000000,Kathmandu,budhanilkantha,16.0,20.0,0,Blacktopped,6.0,3.0,2.0,10.0,West
+80000000,Kathmandu,budhanilkantha,21.0,20.0,0,Blacktopped,5.0,3.0,2.0,9.0,East
+70000000,Kathmandu,dhapasi,17.0,20.0,0,Blacktopped,5.0,3.0,2.0,12.0,East
+130000000,Kathmandu,baluwatar,10.25,20.0,0,Blacktopped,6.0,4.0,3.0,9.0,West
+100000000,Kathmandu,golfutar,19.5,20.0,0,Blacktopped,6.0,3.0,2.0,10.0,East
+100000000,Kathmandu,banasthali,12.8125,13.0,0,Blacktopped,5.0,6.0,3.0,9.0,East
+11000000,Lalitpur,other,3.3125,11.0,0,Gravelled,3.0,4.0,3.0,1.0,South East
+50000000,Kathmandu,budhanilkantha,9.25,20.0,0,Blacktopped,5.0,4.0,2.0,9.0,East
+100000000,Kathmandu,baluwatar,12.875,20.0,0,Blacktopped,10.0,8.0,3.5,5.0,North
+32500000,Kathmandu,sukedhara,4.0,12.0,0,Concrete,6.0,4.0,2.5,1.0,South East
+39900000,Kathmandu,chapali,4.5,14.0,0,Paved,5.0,4.0,3.0,1.0,North West
+15000000,Kathmandu,budhanilkantha,5.0,12.0,0,Gravelled,2.0,2.0,1.0,1.0,South
+52500000,Kathmandu,budhanilkantha,8.0,20.0,0,Blacktopped,5.0,5.0,3.0,3.0,South East
+26500000,Kathmandu,budhanilkantha,4.0,13.0,0,Paved,6.0,6.0,3.0,1.0,East
+25500000,Kathmandu,sitapaila,4.0,13.0,0,Gravelled,6.0,6.0,3.0,1.0,East
+33000000,Kathmandu,other,6.0,20.0,0,Blacktopped,6.0,4.0,2.5,1.0,East
+18500000,Kathmandu,thankot,6.0,13.0,0,Unknown,4.0,4.0,,3.0,South
+62000000,Kathmandu,kalanki,10.0,,1,Unknown,7.0,4.0,,3.0,East
+10500000,Kathmandu,other,4.0,10.0,0,Unknown,,,,0.0,North
+20500000,Bhaktapur,other,3.5,10.0,0,Gravelled,7.0,3.0,3.0,1.0,East
+22000000,Bhaktapur,other,3.5,20.0,0,Blacktopped,,,,0.0,East
+145000000,Kathmandu,balaju,21.0,20.0,0,Blacktopped,,,5.0,7.0,East
+55000000,Kathmandu,budhanilkantha,19.0,20.0,0,Gravelled,5.0,6.0,3.0,4.0,South
+24000000,Kathmandu,sitapaila,4.0,13.0,0,Blacktopped,4.0,4.0,2.5,1.0,East
+37000000,Kathmandu,dhapasi,6.1,32.0,0,Unknown,6.0,6.0,3.0,3.0,South East
+102500000,Kathmandu,golfutar,19.0,13.0,0,Blacktopped,6.0,6.0,3.0,4.0,East
+22000000,Lalitpur,imadol,4.5,13.0,0,Gravelled,7.0,4.0,3.5,2.0,South
+58500000,Kathmandu,pepsicola,6.5,16.0,0,Blacktopped,6.0,6.0,3.0,2.0,East
+18500000,Lalitpur,imadol,3.0,13.0,0,Gravelled,4.0,3.0,2.5,1.0,East
+21000000,Lalitpur,imadol,3.5,13.0,0,Gravelled,4.0,3.0,2.5,1.0,East
+17500000,Lalitpur,imadol,3.125,13.0,0,Unknown,5.0,3.0,3.0,1.0,South
+130000000,Kathmandu,baluwatar,10.0,15.0,0,Blacktopped,5.0,6.0,3.0,3.0,East
+105000000,Kathmandu,budhanilkantha,21.0,15.0,0,Blacktopped,8.0,8.0,4.0,4.0,East
+105000000,Kathmandu,budhanilkantha,64.0,15.0,0,Gravelled,5.0,5.0,3.0,4.0,South
+27500000,Kathmandu,kapan,4.0,16.0,0,Blacktopped,6.0,5.0,3.0,1.0,East
+40000000,Kathmandu,mandikatar,7.0,15.0,0,Blacktopped,7.0,7.0,4.0,2.0,East
+26500000,Kathmandu,hattigauda,5.0,14.0,0,Blacktopped,6.0,6.0,3.0,2.0,West
+22500000,Kathmandu,budhanilkantha,3.1000000000000005,18.0,0,Blacktopped,6.0,6.0,3.0,1.0,North East
+60000000,Kathmandu,budhanilkantha,11.0,15.0,0,Soil Stabilized,6.0,6.0,3.0,4.0,South East
+250000000,Kathmandu,baluwatar,30.0,15.0,0,Unknown,6.0,5.0,3.0,10.0,East
+40000000,Kathmandu,tokha,9.0,13.0,0,Paved,9.0,6.0,4.0,3.0,East
+30000000,Kathmandu,sukedhara,3.5,15.0,0,Blacktopped,6.0,5.0,3.0,1.0,East
+65000000,Kathmandu,other,12.0,14.0,0,Gravelled,6.0,6.0,3.0,4.0,East
+33000000,Kathmandu,budhanilkantha,5.0,13.0,0,Blacktopped,5.0,6.0,3.0,2.0,North
+30500000,Kathmandu,budhanilkantha,4.0,13.0,0,Blacktopped,5.0,5.0,2.0,1.0,West
+14000000,Kathmandu,mandikatar,3.1000000000000005,13.0,0,Gravelled,2.0,2.0,1.0,1.0,South West
+28000000,Kathmandu,budhanilkantha,4.0,13.0,0,Blacktopped,6.0,6.0,3.0,1.0,South East
+41000000,Kathmandu,tokha,4.0,26.0,0,Blacktopped,10.0,5.0,4.0,3.0,South East
+27000000,Kathmandu,budhanilkantha,4.5,14.0,0,Gravelled,6.0,6.0,3.0,2.0,East
+22000000,Kathmandu,tokha,3.1000000000000005,13.0,0,Soil Stabilized,5.0,5.0,3.0,1.0,East
+37000000,Kathmandu,budhanilkantha,8.0,15.0,0,Blacktopped,5.0,5.0,3.0,3.0,South East
+46000000,Kathmandu,baluwatar,6.75,13.0,0,Concrete,4.0,3.0,2.5,1.0,South West
+22500000,Kathmandu,naikap,4.0,13.0,0,Unknown,5.0,3.0,3.0,1.0,East
+29000000,Bhaktapur,other,4.5,20.0,0,Blacktopped,3.0,3.0,2.0,2.0,North
+31000000,Kathmandu,other,3.0,19.686,0,Blacktopped,3.0,4.0,3.0,1.0,East
+42500000,Kathmandu,other,5.3125,29.0,0,Unknown,,,,0.0,West
+37500000,Kathmandu,budhanilkantha,5.0,,1,Unknown,5.0,5.0,3.0,2.0,South East
+13000000,Kathmandu,tarkeshwor,3.25,,1,Unknown,2.0,1.0,1.0,1.0,West
+105000000,Kathmandu,budhanilkantha,64.0,20.0,0,Unknown,4.0,3.0,,4.0,South
+80000000,Kathmandu,baluwatar,9.9375,13.0,0,Gravelled,4.0,5.0,,4.0,West
+25000000,Lalitpur,other,4.5,13.0,0,Gravelled,3.0,4.0,2.0,2.0,East
+32500000,Bhaktapur,other,7.0,20.0,0,Paved,4.0,4.0,2.0,4.0,South
+21000000,Kathmandu,jorpati,3.5,12.0,0,Blacktopped,5.0,3.0,3.0,1.0,South West
+120000000,Kathmandu,other,31.0,20.0,0,Unknown,,,,0.0,West
+20000000,Kathmandu,other,4.3125,10.0,0,Gravelled,7.0,3.0,2.5,2.0,West
+19000000,Bhaktapur,other,3.0,20.0,0,Gravelled,7.0,4.0,3.5,1.0,West
+33500000,Kathmandu,budhanilkantha,4.0,18.0,0,Blacktopped,,4.0,3.0,2.0,South East
+37000000,Kathmandu,other,5.125,13.0,0,Blacktopped,,,,0.0,North East
+36000000,Kathmandu,pasikot,7.5,20.0,0,Unknown,,,,0.0,East
+40000000,Kathmandu,dhapasi,8.75,12.0,0,Concrete,8.0,4.0,3.0,5.0,South
+12500000,Lalitpur,imadol,3.0,20.0,0,Gravelled,2.0,1.0,1.0,1.0,West
+19500000,Lalitpur,imadol,3.25,20.0,0,Gravelled,5.0,3.0,2.5,1.0,East
+22000000,Lalitpur,imadol,3.5,20.0,0,Gravelled,5.0,3.0,2.5,1.0,West
+21500000,Lalitpur,imadol,4.0,20.0,0,Gravelled,4.0,3.0,2.5,1.0,East
+19500000,Lalitpur,imadol,3.5,20.0,0,Gravelled,4.0,3.0,2.5,1.0,North East
+19000000,Lalitpur,imadol,3.0,13.0,0,Gravelled,4.0,3.0,2.5,1.0,South
+18000000,Lalitpur,imadol,3.0,13.0,0,Gravelled,4.0,3.0,2.5,1.0,South
+21000000,Lalitpur,imadol,4.0,12.0,0,Unknown,,3.0,3.0,1.0,East
+26000000,Kathmandu,manamaiju,4.125,16.0,0,Gravelled,8.0,4.0,3.0,1.0,South
+22000000,Kathmandu,syuchatar,6.5,10.0,0,Unknown,5.0,3.0,,1.0,South West
+23000000,Kathmandu,other,4.0,10.0,0,Unknown,7.0,3.0,,1.0,North East
+15500000,Kathmandu,other,3.625,13.0,0,Unknown,5.0,2.0,,1.0,North West
+23500000,Lalitpur,imadol,3.3,10.0,0,Unknown,6.0,4.0,3.0,1.0,North
+57500000,Kathmandu,maharajgunj,6.25,12.0,0,Blacktopped,,,,0.0,North East
+90000000,Kathmandu,baluwatar,10.0,20.0,0,Unknown,5.0,5.0,,3.0,South East
+17000000,Kathmandu,kalanki,4.0,10.0,0,Blacktopped,4.0,3.0,2.5,1.0,North West
+12500000,Lalitpur,imadol,3.25,13.0,0,Gravelled,2.0,1.0,1.5,1.0,South
+45000000,Kathmandu,budhanilkantha,11.0,22.0,0,Unknown,4.0,4.0,3.0,4.0,South West
+12500000,Lalitpur,tikathali,3.0,13.0,0,Gravelled,2.0,1.0,1.5,1.0,South
+19000000,Lalitpur,imadol,3.5,13.0,0,Gravelled,4.0,3.0,2.5,2.0,North West
+32000000,Kathmandu,pasikot,10.0,20.0,0,Unknown,,,,0.0,South West
+15500000,Kathmandu,kadaghari,4.0,20.0,0,Gravelled,2.0,1.0,1.5,2.0,South West
+24500000,Kathmandu,samakhusi,3.0,16.0,0,Gravelled,,3.0,2.0,1.0,East
+28500000,Kathmandu,pasikot,5.5,20.0,0,Unknown,6.0,6.0,,1.0,South East
+21500000,Lalitpur,tikathali,3.5,13.0,0,Gravelled,,,,1.0,South West
+12500000,Lalitpur,other,5.0,16.0,0,Blacktopped,3.0,1.0,2.0,1.0,West
+32500000,Kathmandu,bafal,4.5,20.0,0,Blacktopped,11.0,,,1.0,East
+22000000,Lalitpur,imadol,4.0,10.0,0,Gravelled,5.0,3.0,2.5,1.0,North West
+17000000,Kathmandu,tarkeshwor,3.1000000000000005,20.0,0,Blacktopped,,2.0,3.0,1.0,South
+11000000,Lalitpur,tikathali,2.75,13.0,0,Gravelled,2.0,1.0,1.5,2.0,West
+13000000,Lalitpur,imadol,3.0,13.0,0,Gravelled,4.0,2.0,1.5,1.0,North East
+42500000,Kathmandu,other,5.3125,29.0,0,Unknown,,,5.0,0.0,East
+30000000,Kathmandu,tokha,5.0,14.0,0,Gravelled,6.0,5.0,3.0,2.0,North
+31500000,Lalitpur,bhaisepati,4.3,12.0,0,Paved,4.0,4.0,3.0,1.0,South
+18000000,Lalitpur,harisiddhi,3.1875,18.0,0,Unknown,3.0,3.0,3.0,1.0,South East
+57500000,Kathmandu,budhanilkantha,8.0,20.0,0,Paved,4.0,5.0,3.0,1.0,South West
+30000000,Kathmandu,chabahil,2.0,25.0,0,Blacktopped,,3.0,3.0,1.0,East
+60000000,Kathmandu,chabahil,9.5,15.0,0,Blacktopped,,,2.0,3.0,East
+35000000,Kathmandu,other,3.625,12.0,0,Paved,7.0,3.0,2.5,2.0,West
+25000000,Kathmandu,chabahil,2.5,20.0,0,Paved,6.0,4.0,4.0,2.0,East
+15500000,Kathmandu,gothatar,3.5,13.0,0,Blacktopped,,,2.0,0.0,North
+75000000,Kathmandu,other,9.0,12.0,0,Blacktopped,,,5.0,0.0,East
+75000000,Kathmandu,chabahil,10.0,16.0,0,Gravelled,,,3.0,0.0,East
+39500000,Kathmandu,other,6.0,18.0,0,Blacktopped,,,4.0,3.0,East
+37000000,Kathmandu,golfutar,4.0,20.0,0,Blacktopped,5.0,6.0,3.0,2.0,South
+25600000,Lalitpur,dhapakhel,4.0,10.0,0,Gravelled,,,4.0,1.0,East
+36500000,Kathmandu,budhanilkantha,6.25,20.0,0,Blacktopped,5.0,4.0,2.0,2.0,East
+102500000,Kathmandu,golfutar,19.0,20.0,0,Blacktopped,5.0,,2.0,0.0,East
+22500000,Kathmandu,sanobharyang,3.25,14.0,0,Blacktopped,5.0,3.0,3.0,1.0,East
+23500000,Kathmandu,sanobharyang,3.0,15.0,0,Blacktopped,5.0,3.0,3.0,2.0,East
+22500000,Kathmandu,budhanilkantha,3.1875,15.0,0,Gravelled,4.0,3.0,3.0,1.0,East
+32500000,Kathmandu,budhanilkantha,4.0,15.0,0,Gravelled,5.0,4.0,3.0,1.0,East
+42500000,Kathmandu,chapali,12.0,15.0,0,Blacktopped,5.0,,3.0,4.0,East
+11000000,Kathmandu,thankot,4.0,3.0,0,Unknown,10.0,3.0,2.0,0.0,East
+42500000,Kathmandu,sukedhara,5.0,12.0,0,Paved,5.0,3.0,2.0,1.0,East
+35000000,Kathmandu,budhanilkantha,6.0,18.0,0,Gravelled,5.0,4.0,2.0,2.0,East
+37000000,Kathmandu,golfutar,4.0,20.0,0,Blacktopped,5.0,5.0,3.0,1.0,South
+45000000,Kathmandu,sukedhara,6.0,20.0,0,Blacktopped,6.0,6.0,3.0,3.0,East
+39000000,Lalitpur,other,11.0,,1,Unknown,2.0,1.0,1.0,2.0,East
+17000000,Kathmandu,manamaiju,3.75,12.0,0,Paved,5.0,3.0,3.0,1.0,East
+16500000,Kathmandu,other,3.0,10.0,0,Gravelled,6.0,3.0,2.5,1.0,South East
+20500000,Kathmandu,sitapaila,3.75,13.0,0,Blacktopped,4.0,4.0,2.5,1.0,East
+25000000,Lalitpur,imadol,4.75,13.0,0,Blacktopped,7.0,6.0,3.0,3.0,North East
+12500000,Bhaktapur,other,3.0,16.0,0,Unknown,,,2.0,0.0,East
+21000000,Lalitpur,imadol,4.0,20.0,0,Gravelled,4.0,5.0,1.0,1.0,South West
+18000000,Kathmandu,kapan,4.75,13.0,0,Concrete,6.0,3.0,3.0,2.0,South
+35200000,Lalitpur,bhaisepati,5.5,20.0,0,Blacktopped,4.0,4.0,,1.0,East
+37100000,Lalitpur,bhaisepati,6.0,20.0,0,Blacktopped,4.0,4.0,,1.0,West
+34500000,Lalitpur,bhaisepati,5.25,20.0,0,Blacktopped,4.0,4.0,,1.0,West
+45000000,Kathmandu,budhanilkantha,6.0,13.0,0,Paved,5.0,6.0,3.0,3.0,North East
+22500000,Kathmandu,sanobharyang,3.1000000000000005,14.0,0,Gravelled,6.0,5.0,3.0,1.0,East
+23500000,Kathmandu,swayambhu,3.0,13.0,0,Paved,6.0,5.0,3.0,1.0,East
+102500000,Kathmandu,golfutar,19.0,13.0,0,Blacktopped,6.0,6.0,3.0,4.0,East
+28200000,Lalitpur,bhaisepati,4.25,40.0,0,Blacktopped,4.0,4.0,2.0,1.0,North East
+13000000,Kathmandu,kadaghari,3.5,10.0,0,Gravelled,2.0,1.0,1.0,2.0,East
+32500000,Kathmandu,budhanilkantha,4.0,13.0,0,Blacktopped,5.0,5.0,3.0,1.0,East
+26000000,Kathmandu,other,5.0,13.0,0,Blacktopped,11.0,9.0,3.0,1.0,North
+24000000,Kathmandu,chapali,5.0,13.0,0,Gravelled,7.0,8.0,4.0,1.0,South East
+17700000,Lalitpur,dhapakhel,2.5,12.0,0,Blacktopped,3.0,4.0,2.5,1.0,West
+16800000,Kathmandu,pasikot,3.0,14.0,0,Gravelled,5.0,5.0,3.0,1.0,North East
+34000000,Kathmandu,budhanilkantha,5.5,30.0,0,Blacktopped,6.0,6.0,3.0,2.0,North East
+22500000,Kathmandu,budhanilkantha,3.125,14.0,0,Gravelled,5.0,5.0,3.0,1.0,South East
+42500000,Kathmandu,chapali,12.0,14.0,0,Gravelled,5.0,6.0,3.0,4.0,South East
+41000000,Kathmandu,baluwatar,5.0,10.0,0,Blacktopped,7.0,3.0,2.5,1.0,North
+15000000,Kathmandu,other,8.2,4.0,0,Unknown,3.0,3.0,,2.0,West
+37500000,Lalitpur,bhaisepati,7.25,12.0,0,Blacktopped,8.0,6.0,4.0,1.0,North West
+16000000,Kathmandu,other,3.0,13.0,0,Blacktopped,5.0,3.0,2.5,1.0,East
+15000000,Kathmandu,kapan,3.2,,1,Unknown,4.0,4.0,3.0,2.0,West
+21500000,Lalitpur,tikathali,4.0,20.0,0,Concrete,6.0,4.0,2.5,3.0,West
+23500000,Kathmandu,jorpati,3.0,,1,Alley,,,3.0,0.0,North East
+60000000,Kathmandu,baluwatar,6.0,13.0,0,Blacktopped,5.0,5.0,2.5,1.0,South
+30000000,Lalitpur,bhaisepati,3.0,,1,Unknown,4.0,4.0,,1.0,East
+81000000,Kathmandu,pasikot,21.0,15.0,0,Gravelled,6.0,6.0,3.0,6.0,East
+55000000,Kathmandu,pasikot,12.0,22.0,0,Blacktopped,5.0,5.0,2.0,6.0,North
+13000000,Kathmandu,thankot,3.0,23.0,0,Blacktopped,6.0,2.0,3.0,1.0,West
+30000000,Kathmandu,bafal,3.0,,1,Unknown,4.0,3.0,,1.0,East
+17500000,Kathmandu,other,3.25,15.0,0,Unknown,5.0,4.0,3.0,1.0,North
+65000000,Kathmandu,other,12.0,12.0,0,Blacktopped,6.0,5.0,2.0,1.0,East
+9500000,Kathmandu,other,3.0,13.0,0,Gravelled,3.0,1.0,,1.0,South
+9000000,Kathmandu,other,6.375,10.0,0,Paved,6.0,3.0,3.0,1.0,East
+80000000,Kathmandu,other,9.0,8.0,0,Paved,,10.0,4.0,2.0,South
+20000000,Lalitpur,imadol,3.0,,1,Unknown,3.0,3.0,,1.0,East
+31000000,Kathmandu,bafal,4.0,10.0,0,Blacktopped,7.0,3.0,3.0,1.0,South
+19500000,Lalitpur,imadol,3.0,20.0,0,Unknown,5.0,3.0,3.0,1.0,North East
+150000000,Kathmandu,budhanilkantha,20.0,18.0,0,Blacktopped,6.0,6.0,2.0,4.0,East
+250000000,Kathmandu,budhanilkantha,96.0,18.0,0,Blacktopped,5.0,7.0,2.0,,East
+37000000,Kathmandu,budhanilkantha,6.0,16.0,0,Blacktopped,6.0,6.0,3.0,2.0,East
+19000000,Kathmandu,budhanilkantha,3.0,15.0,0,Blacktopped,4.0,3.0,2.0,1.0,East
+105000000,Kathmandu,baluwatar,12.0,16.0,0,Blacktopped,6.0,5.0,3.0,3.0,East
+65000000,Kathmandu,dhapasi,8.0,22.0,0,Blacktopped,5.0,6.0,3.0,3.0,South East
+19500000,Lalitpur,imadol,3.25,20.0,0,Blacktopped,5.0,3.0,2.5,1.0,West
+24000000,Kathmandu,sitapaila,4.0,14.0,0,Paved,8.0,5.0,3.0,1.0,West
+35000000,Bhaktapur,other,4.75,30.0,0,Blacktopped,3.0,4.0,,3.0,East
+20000000,Lalitpur,tikathali,4.0,15.0,0,Gravelled,5.0,2.0,4.0,1.0,East
+23500000,Lalitpur,imadol,4.0,13.0,0,Gravelled,6.0,4.0,3.0,1.0,West
+24000000,Kathmandu,jorpati,3.9375,18.0,0,Blacktopped,4.0,4.0,2.0,1.0,South
+40000000,Lalitpur,tikathali,9.375,,1,Paved,4.0,4.0,3.0,2.0,South
+39999999,Bhaktapur,other,5.125,28.0,0,Blacktopped,4.0,3.0,3.0,2.0,South
+43500000,Kathmandu,other,7.75,13.0,0,Blacktopped,7.0,3.0,3.0,1.0,West
+22500000,Kathmandu,basundhara,2.5,16.0,0,Blacktopped,4.0,3.0,2.0,1.0,East
+45000000,Kathmandu,golfutar,6.0,20.0,0,Blacktopped,,4.0,3.0,2.0,East
+85000000,Kathmandu,samakhusi,13.0,20.0,0,Blacktopped,5.0,6.0,3.0,4.0,East
+160000000,Kathmandu,budhanilkantha,21.0,20.0,0,Blacktopped,6.0,6.0,3.0,5.0,East
+61000000,Kathmandu,samakhusi,11.0,13.0,0,Blacktopped,12.0,8.0,4.0,4.0,East
+45000000,Kathmandu,golfutar,6.0,15.0,0,Blacktopped,6.0,6.0,3.0,2.0,East
+49500000,Kathmandu,chabahil,4.5,14.0,0,Blacktopped,5.0,5.0,3.0,2.0,East
+24000000,Kathmandu,baniyatar,3.5,15.0,0,Blacktopped,6.0,6.0,3.0,1.0,North East
+45000000,Kathmandu,basundhara,8.0,20.0,0,Blacktopped,6.0,6.0,3.0,4.0,South West
+60000000,Kathmandu,basundhara,10.0,15.0,0,Blacktopped,7.0,7.0,3.0,4.0,South
+22500000,Kathmandu,basundhara,2.5,14.0,0,Paved,5.0,5.0,3.0,1.0,East
+69000000,Kathmandu,dhapasi,12.0,22.0,0,Blacktopped,5.0,5.0,3.0,0.0,South
+62000000,Kathmandu,budhanilkantha,17.0,14.0,0,Gravelled,5.0,6.0,3.0,4.0,South West
+69000000,Kathmandu,dhapasi,12.0,20.0,0,Blacktopped,7.0,7.0,3.0,4.0,South East
+45000000,Kathmandu,golfutar,6.0,15.0,0,Blacktopped,6.0,7.0,3.0,2.0,East
+65000000,Kathmandu,other,12.0,16.0,0,Blacktopped,6.0,5.0,2.0,0.0,East
+42000000,Kathmandu,sukedhara,6.0,20.0,0,Paved,8.0,7.0,4.0,4.0,South East
+13000000,Lalitpur,imadol,3.5,10.0,0,Gravelled,2.0,1.0,1.35,1.0,North East
+12700000,Lalitpur,imadol,3.1875,10.0,0,Gravelled,2.0,1.0,1.5,1.0,North
+11000000,Lalitpur,imadol,2.5,16.0,0,Gravelled,2.0,1.0,1.5,1.0,West
+12000000,Lalitpur,imadol,3.0,13.0,0,Gravelled,2.0,1.0,1.5,1.0,West
+12500000,Lalitpur,tikathali,3.8125,13.0,0,Gravelled,2.0,1.0,1.5,1.0,East
+19000000,Kathmandu,budhanilkantha,3.5,10.0,0,Gravelled,8.0,4.0,3.0,1.0,North
+11500000,Lalitpur,tikathali,2.875,13.0,0,Gravelled,2.0,1.0,1.5,1.0,South
+15000000,Lalitpur,tikathali,4.125,16.0,0,Blacktopped,2.0,1.0,1.5,1.0,North East
+11000000,Lalitpur,tikathali,3.0,13.0,0,Gravelled,2.0,1.0,1.5,1.0,East
+23000000,Kathmandu,bhangal,4.0,13.0,0,Gravelled,5.0,5.0,3.0,1.0,West
+60000000,Kathmandu,baluwatar,5.5,14.0,0,Blacktopped,7.0,4.0,4.0,4.0,East
+60000000,Kathmandu,baluwatar,5.5,13.0,0,Paved,5.0,6.0,4.0,4.0,East
+25500000,Kathmandu,basundhara,4.0,14.0,0,Blacktopped,7.0,4.0,3.0,1.0,East
+55000000,Kathmandu,samakhusi,7.0,14.0,0,Blacktopped,5.0,4.0,2.0,2.0,South East
+22200000,Lalitpur,other,3.25,,1,Unknown,4.0,5.0,,1.0,South West
+24000000,Kathmandu,kapan,3.3,13.0,0,Blacktopped,5.0,3.0,2.0,1.0,East
+55000000,Kathmandu,samakhusi,7.0,14.0,0,Blacktopped,5.0,6.0,3.0,2.0,South
+25500000,Kathmandu,basundhara,3.75,14.0,0,Blacktopped,7.0,6.0,4.0,1.0,South West
+27500000,Kathmandu,mandikatar,4.0,15.0,0,Blacktopped,6.0,3.0,2.0,1.0,East
+63000000,Kathmandu,budhanilkantha,10.0,16.0,0,Blacktopped,5.0,4.0,2.0,2.0,East
+60000000,Kathmandu,budhanilkantha,17.0,20.0,0,Blacktopped,5.0,5.0,2.0,0.0,East
+34500000,Kathmandu,budhanilkantha,6.0,30.0,0,Blacktopped,6.0,4.0,3.0,2.0,East
+38000000,Kathmandu,budhanilkantha,9.0,16.0,0,Blacktopped,,3.0,2.0,3.0,East
+12000000,Lalitpur,imadol,5.25,4.0,0,Concrete,4.0,1.0,1.5,0.0,North East
+8700000,Lalitpur,other,1.0,,1,Concrete,,2.0,3.0,0.0,South
+12500000,Lalitpur,tikathali,3.0,13.0,0,Unknown,2.0,1.0,1.0,1.0,East
+23500000,Lalitpur,imadol,3.75,13.0,0,Blacktopped,4.0,4.0,3.0,1.0,West
+27000000,Lalitpur,imadol,3.5,13.0,0,Blacktopped,6.0,4.0,3.0,0.0,East
+27600000,Kathmandu,mandikatar,4.0,13.0,0,Gravelled,7.0,6.0,3.0,1.0,East
+70000000,Kathmandu,budhanilkantha,22.0,16.0,0,Blacktopped,5.0,4.0,,10.0,East
+50000000,Kathmandu,chabahil,4.5,16.0,0,Blacktopped,4.0,4.0,2.0,2.0,East
+22500000,Kathmandu,banasthali,3.0,15.0,0,Blacktopped,4.0,3.0,2.0,1.0,East
+23500000,Kathmandu,swayambhu,3.0,16.0,0,Blacktopped,,3.0,2.0,1.0,East
+70000000,Kathmandu,budhanilkantha,22.0,15.0,0,Blacktopped,6.0,7.0,3.0,10.0,East
+160000000,Kathmandu,budhanilkantha,21.0,20.0,0,Blacktopped,10.0,10.0,4.0,5.0,East
+42500000,Kathmandu,baluwatar,6.0,15.0,0,Blacktopped,6.0,6.0,3.0,0.0,South East
+18000000,Kathmandu,budhanilkantha,3.1000000000000005,13.0,0,Gravelled,5.0,5.0,3.0,1.0,North
+27500000,Kathmandu,bhangal,4.0,14.0,0,Gravelled,6.0,6.0,3.0,2.0,East
+33000000,Kathmandu,other,5.0,15.0,0,Blacktopped,5.0,3.0,2.5,1.0,West
+145000000,Kathmandu,budhanilkantha,20.0,18.0,0,Blacktopped,5.0,6.0,3.0,4.0,East
+21000000,Lalitpur,imadol,4.0,20.0,0,Gravelled,4.0,5.0,2.5,1.0,South West
+28500000,Lalitpur,bhaisepati,4.8125,13.0,0,Blacktopped,5.0,4.0,3.0,1.0,South East
+17500000,Kathmandu,ramkot,5.0,20.0,0,Unknown,4.0,2.0,,0.0,North East
+15500000,Kathmandu,ramkot,4.0,,1,Unknown,4.0,2.0,2.0,1.0,North East
+15500000,Kathmandu,ramkot,4.0,20.0,0,Unknown,4.0,2.0,,1.0,North East
+42000000,Kathmandu,chapali,8.5,13.0,0,Gravelled,7.0,6.0,3.0,3.0,East
+19000000,Lalitpur,imadol,3.25,,1,Blacktopped,4.0,3.0,3.0,2.0,West
+21000000,Lalitpur,other,3.0625,13.0,0,Blacktopped,3.0,2.0,2.5,1.0,South
+85000000,Kathmandu,basundhara,14.0,14.0,0,Blacktopped,7.0,8.0,3.0,4.0,East
+17000000,Kathmandu,kapan,3.5,10.0,0,Soil Stabilized,8.0,3.0,,2.0,North
+18500000,Kathmandu,gothatar,3.0,14.0,0,Gravelled,3.0,3.0,2.5,1.0,East
+17000000,Kathmandu,kapan,3.0,16.0,0,Gravelled,4.0,5.0,3.0,1.0,West
+32500000,Kathmandu,mandikatar,4.0,20.0,0,Blacktopped,8.0,6.0,3.0,1.0,South East
+29800000,Kathmandu,budhanilkantha,4.0,15.0,0,Paved,5.0,5.0,3.0,2.0,East
+33500000,Kathmandu,hattigauda,5.5,14.0,0,Gravelled,5.0,5.0,3.0,1.0,North West
+29900000,Kathmandu,budhanilkantha,5.0,20.0,0,Blacktopped,7.0,6.0,3.0,2.0,South West
+49000000,Kathmandu,basundhara,5.3,14.0,0,Blacktopped,6.0,6.0,3.0,2.0,South
+29900000,Kathmandu,other,3.0,10.0,0,Concrete,5.0,3.0,2.5,1.0,South
+21000000,Kathmandu,tokha,3.0,13.0,0,Paved,6.0,6.0,3.0,1.0,East
+100000000,Kathmandu,golfutar,19.0,13.0,0,Blacktopped,6.0,6.0,3.0,5.0,East
+45000000,Kathmandu,hattigauda,6.0,13.0,0,Blacktopped,5.0,5.0,3.0,1.0,North
+33500000,Kathmandu,tokha,4.0,14.0,0,Blacktopped,6.0,6.0,3.0,1.0,South East
+28500000,Kathmandu,hattigauda,4.0,15.0,0,Gravelled,5.0,5.0,3.0,1.0,North
+50000000,Kathmandu,basundhara,11.0,16.0,0,Blacktopped,5.0,5.0,3.0,3.0,East
+35000000,Kathmandu,other,5.0,20.0,0,Blacktopped,5.0,5.0,3.0,2.0,East
+49000000,Kathmandu,budhanilkantha,8.5,13.0,0,Gravelled,5.0,5.0,3.0,2.0,West
+39000000,Kathmandu,thulo bharyang,7.0,15.0,0,Blacktopped,5.0,5.0,3.0,3.0,East
+29000000,Kathmandu,tokha,4.0,13.0,0,Blacktopped,6.0,6.0,3.0,1.0,East
+44500000,Kathmandu,budhanilkantha,5.0,16.0,0,Blacktopped,5.0,5.0,3.0,1.0,South
+29800000,Kathmandu,basundhara,4.1,16.0,0,Blacktopped,5.0,5.0,3.0,1.0,East
+38700000,Kathmandu,baneshwor,4.0,15.0,0,Blacktopped,6.0,5.0,3.0,3.0,East
+39000000,Kathmandu,other,4.0,13.0,0,Blacktopped,6.0,5.0,3.0,3.0,East
+15000000,Kathmandu,syuchatar,4.75,18.0,0,Concrete,4.0,2.0,1.5,1.0,South
+155000000,Kathmandu,thulo bharyang,14.5,20.0,0,Blacktopped,9.0,6.0,5.5,,North
+32500000,Kathmandu,other,5.75,11.0,0,Blacktopped,4.0,3.0,2.0,4.0,East
+90000000,Lalitpur,other,20.0,16.0,0,Blacktopped,4.0,2.0,2.5,3.0,South
+19000000,Lalitpur,imadol,3.375,13.0,0,Gravelled,,4.0,3.0,1.0,South East
+21000000,Kathmandu,sitapaila,4.0,14.0,0,Concrete,6.0,5.0,2.5,1.0,East
+21500000,Lalitpur,imadol,3.25,20.0,0,Blacktopped,5.0,3.0,2.5,1.0,South
+22500000,Lalitpur,imadol,3.5,20.0,0,Blacktopped,6.0,3.0,2.5,1.0,South
+35000000,Kathmandu,golfutar,7.0,20.0,0,Gravelled,4.0,4.0,2.0,2.0,East
+60000000,Kathmandu,mandikatar,14.0,16.0,0,Blacktopped,5.0,4.0,2.0,2.0,East
+75000000,Kathmandu,dhumbarahi,11.0,18.0,0,Blacktopped,,4.0,2.0,0.0,East
+36500000,Kathmandu,basundhara,5.0,15.0,0,Gravelled,4.0,3.0,2.0,1.0,East
+37500000,Kathmandu,hattigauda,5.0,15.0,0,Blacktopped,4.0,3.0,2.0,1.0,South East
+25000000,Kathmandu,tokha,3.1000000000000005,12.0,0,Gravelled,4.0,3.0,2.0,1.0,East
+24000000,Kathmandu,budhanilkantha,4.0,14.0,0,Blacktopped,4.0,3.0,2.0,1.0,East
+35500000,Kathmandu,basundhara,4.75,15.0,0,Gravelled,4.0,3.0,3.0,1.0,East
+110000000,Kathmandu,chapali,16.0,16.0,0,Blacktopped,4.0,4.0,,0.0,East
+55000000,Kathmandu,other,5.0,15.0,0,Blacktopped,4.0,3.0,,2.0,East
+35500000,Kathmandu,hattigauda,5.5,15.0,0,Blacktopped,4.0,4.0,2.0,2.0,East
+29500000,Kathmandu,tokha,4.0,13.0,0,Blacktopped,4.0,3.0,2.0,1.0,East
+49500000,Kathmandu,pasikot,8.2,16.0,0,Blacktopped,,4.0,2.0,3.0,East
+95000000,Kathmandu,sukedhara,17.3,15.0,0,Blacktopped,,4.0,2.0,0.0,East
+28000000,Kathmandu,kapan,4.5,14.0,0,Blacktopped,4.0,3.0,2.0,2.0,South East
+80000000,Kathmandu,pasikot,21.0,16.0,0,Blacktopped,,4.0,,0.0,East
+35000000,Kathmandu,dhapasi,5.0,15.0,0,Blacktopped,4.0,4.0,2.0,2.0,East
+57500000,Kathmandu,chapali,12.0,16.0,0,Blacktopped,4.0,4.0,2.0,4.0,South East
+300000000,Kathmandu,dhumbarahi,52.0,20.0,0,Blacktopped,4.0,4.0,,0.0,East
+55000000,Kathmandu,golfutar,9.0,20.0,0,Blacktopped,4.0,4.0,2.0,3.0,South East
+67500000,Kathmandu,maharajgunj,9.0,20.0,0,Blacktopped,4.0,4.0,,4.0,South East
+55000000,Kathmandu,maharajgunj,8.0,14.0,0,Blacktopped,4.0,3.0,2.0,3.0,South East
+35000000,Kathmandu,samakhusi,5.0,15.0,0,Blacktopped,6.0,3.0,2.0,2.0,East
+36000000,Kathmandu,budhanilkantha,6.0,15.0,0,Blacktopped,5.0,4.0,2.0,2.0,North East
+26000000,Kathmandu,kapan,4.0,14.0,0,Blacktopped,4.0,3.0,2.0,2.0,North East
+47500000,Kathmandu,golfutar,9.0,16.0,0,Blacktopped,5.0,4.0,2.0,3.0,South East
+18200000,Kathmandu,kapan,3.2,13.0,0,Blacktopped,5.0,5.0,3.0,1.0,East
+26000000,Kathmandu,kapan,4.0,14.0,0,Blacktopped,6.0,5.0,3.0,1.0,East
+39000000,Kathmandu,swayambhu,7.0,14.0,0,Paved,5.0,5.0,3.0,2.0,East
+33500000,Kathmandu,hattigauda,5.5,13.0,0,Gravelled,5.0,5.0,3.0,2.0,North West
+39900000,Kathmandu,basundhara,7.0,14.0,0,Blacktopped,5.0,6.0,3.0,2.0,East
+32500000,Kathmandu,mandikatar,4.0,20.0,0,Blacktopped,8.0,7.0,4.0,1.0,South East
+29000000,Kathmandu,budhanilkantha,5.0,14.0,0,Gravelled,5.0,5.0,3.0,2.0,South
+36000000,Kathmandu,budhanilkantha,6.0,13.0,0,Blacktopped,5.0,5.0,3.0,1.0,East
+47500000,Kathmandu,golfutar,9.0,15.0,0,Soil Stabilized,4.0,5.0,3.0,3.0,East
+28000000,Kathmandu,tarkeshwor,4.0,12.0,0,Blacktopped,,,,0.0,East
+15000000,Lalitpur,imadol,2.5,13.0,0,Gravelled,5.0,3.0,2.5,1.0,West
+20000000,Lalitpur,imadol,3.5,13.0,0,Gravelled,6.0,3.0,2.5,2.0,North
+23000000,Kathmandu,samakhusi,3.5,13.0,0,Gravelled,6.0,5.0,3.0,1.0,North West
+18500000,Lalitpur,imadol,3.5,13.0,0,Gravelled,5.0,2.0,2.5,1.0,West
+24500000,Kathmandu,hattigauda,4.0,22.0,0,Gravelled,6.0,5.0,3.0,1.0,North East
+23800000,Kathmandu,bhangal,4.0,18.0,0,Blacktopped,6.0,6.0,3.0,1.0,East
+39000000,Kathmandu,other,6.5,15.0,0,Soil Stabilized,6.0,6.0,3.0,2.0,South
+31000000,Kathmandu,budhanilkantha,4.5,14.0,0,Paved,5.0,5.0,3.0,1.0,South West
+29000000,Kathmandu,tokha,4.0,13.0,0,Gravelled,6.0,5.0,3.0,1.0,South
+25000000,Kathmandu,other,3.5,13.0,0,Gravelled,6.0,5.0,3.0,1.0,South
+56000000,Kathmandu,maharajgunj,8.0,15.0,0,Blacktopped,5.0,5.0,3.0,2.0,South
+67500000,Kathmandu,maharajgunj,9.0,20.0,0,Blacktopped,5.0,5.0,3.0,3.0,South East
+37500000,Kathmandu,samakhusi,3.75,13.0,0,Blacktopped,6.0,6.0,3.0,1.0,East
+35000000,Kathmandu,samakhusi,4.75,13.0,0,Blacktopped,6.0,5.0,3.0,1.0,East
+22000000,Lalitpur,imadol,3.5,20.0,0,Gravelled,5.0,3.0,2.5,2.0,East
+19500000,Lalitpur,imadol,3.5,13.0,0,Gravelled,5.0,3.0,2.5,2.0,East
+17000000,Lalitpur,other,3.5,20.0,0,Blacktopped,5.0,3.0,2.5,2.0,South
+17500000,Lalitpur,imadol,3.125,16.0,0,Gravelled,6.0,4.0,2.5,1.0,South
+17500000,Lalitpur,imadol,3.125,13.0,0,Gravelled,5.0,3.0,2.5,1.0,South East
+22000000,Kathmandu,manamaiju,3.25,20.0,0,Blacktopped,,,,0.0,East
+22000000,Kathmandu,naikap,6.0,11.0,0,Gravelled,11.0,3.0,2.5,1.0,South
+19000000,Lalitpur,imadol,3.5,,1,Unknown,4.0,3.0,,1.0,North
+22000000,Kathmandu,other,2.75,13.0,0,Paved,5.0,2.0,2.5,1.0,East
+17500000,Kathmandu,other,3.1000000000000005,15.0,0,Unknown,5.0,4.0,3.0,1.0,North
+18000000,Lalitpur,imadol,3.125,,1,Unknown,4.0,3.0,2.0,1.0,South
+34000000,Kathmandu,pepsicola,6.0,14.0,0,Unknown,5.0,4.0,,1.0,South
+26300000,Kathmandu,tokha,4.0,13.0,0,Unknown,5.0,,,1.0,East
+37000000,Kathmandu,basundhara,5.25,13.0,0,Unknown,6.0,,,1.0,East
+17000000,Lalitpur,imadol,3.375,13.0,0,Gravelled,4.0,3.0,2.5,1.0,South
+17000000,Lalitpur,imadol,3.0,13.0,0,Gravelled,8.0,3.0,2.5,1.0,South
+16000000,Kathmandu,tokha,3.0,12.0,0,Paved,4.0,3.0,,1.0,East
+22000000,Lalitpur,imadol,3.75,13.0,0,Blacktopped,10.0,3.0,3.0,1.0,South
+11500000,Kathmandu,tarkeshwor,4.0,13.0,0,Blacktopped,2.0,1.0,1.0,1.0,North East
+19700000,Lalitpur,imadol,3.5,13.0,0,Unknown,4.0,4.0,3.0,2.0,South
+29000000,Kathmandu,baniyatar,4.0,20.0,0,Gravelled,6.0,5.0,3.0,1.0,East
+290000000,Kathmandu,mandikatar,55.0,15.0,0,Blacktopped,6.0,5.0,2.0,,East
+45000000,Kathmandu,hattigauda,8.5,13.0,0,Gravelled,6.0,6.0,3.0,3.0,East
+36000000,Kathmandu,golfutar,7.0,30.0,0,Soil Stabilized,4.0,5.0,3.0,3.0,West
+35500000,Kathmandu,hattigauda,5.5,13.0,0,Gravelled,5.0,5.0,3.0,2.0,North West
+6100000,Kathmandu,other,3.0625,16.0,0,Blacktopped,,,3.0,0.0,North
+24100000,Kathmandu,thulo bharyang,2.75,13.0,0,Paved,3.0,3.0,3.0,0.0,South West
+15500000,Bhaktapur,other,3.0,13.0,0,Gravelled,4.0,2.0,,1.0,East
+40000000,Kathmandu,budhanilkantha,7.5,20.0,0,Paved,5.0,5.0,3.0,3.0,East
+20000000,Lalitpur,other,3.0,20.0,0,Blacktopped,3.0,2.0,3.0,1.0,South
+18000000,Lalitpur,imadol,3.1000000000000005,13.0,0,Blacktopped,5.0,3.0,3.0,1.0,West
+35000000,Lalitpur,harisiddhi,6.5,12.0,0,Gravelled,,,3.0,1.0,East
+17000000,Kathmandu,manamaiju,3.0,12.0,0,Unknown,,,,0.0,East
+26000000,Kathmandu,gongabu,3.5,13.0,0,Blacktopped,4.0,3.0,2.5,0.0,North
+25500000,Kathmandu,dhapasi,3.5,13.0,0,Blacktopped,5.0,6.0,3.0,1.0,East
+68000000,Kathmandu,chapali,12.0,15.0,0,Blacktopped,5.0,5.0,3.0,4.0,East
+21500000,Kathmandu,bhangal,3.5,20.0,0,Gravelled,6.0,5.0,3.0,1.0,North East
+18200000,Kathmandu,mandikatar,3.0,13.0,0,Gravelled,6.0,,3.0,5.0,West
+80000000,Kathmandu,pasikot,21.0,14.0,0,Blacktopped,4.0,4.0,3.0,4.0,East
+19900000,Kathmandu,bhangal,3.1000000000000005,12.0,0,Paved,6.0,5.0,3.0,1.0,South West
+72000000,Kathmandu,dhapasi,17.0,15.0,0,Blacktopped,5.0,5.0,3.0,0.0,South West
+60000000,Kathmandu,baluwatar,6.0,13.0,0,Blacktopped,5.0,5.0,3.0,0.0,North East
+57500000,Kathmandu,budhanilkantha,12.0,15.0,0,Blacktopped,6.0,5.0,3.0,6.0,North West
+66000000,Kathmandu,dhapasi,14.0,20.0,0,Blacktopped,5.0,5.0,3.0,4.0,South East
+29900000,Kathmandu,other,4.0,13.0,0,Blacktopped,7.0,5.0,3.0,1.0,South West
+29900000,Kathmandu,other,4.0,13.0,0,Blacktopped,7.0,7.0,3.0,1.0,South East
+33500000,Kathmandu,dhapasi,5.0,20.0,0,Blacktopped,4.0,4.0,3.0,1.0,North East
+37500000,Lalitpur,other,4.75,16.0,0,Gravelled,5.0,4.0,,1.0,East
+23000000,Kathmandu,balkhu,5.25,20.0,0,Unknown,3.0,2.0,3.0,3.0,East
+20600000,Kathmandu,swayambhu,3.1000000000000005,13.0,0,Soil Stabilized,5.0,3.0,3.0,1.0,North East
+26000000,Kathmandu,other,4.0,26.0,0,Blacktopped,5.0,3.0,3.0,1.0,West
+65000000,Kathmandu,dhapasi,8.0,20.0,0,Blacktopped,5.0,5.0,,3.0,South
+400000000,Kathmandu,budhanilkantha,73.0,20.0,0,Blacktopped,6.0,6.0,3.0,,East
+45000000,Kathmandu,budhanilkantha,7.0,15.0,0,Blacktopped,4.0,5.0,3.0,3.0,South East
+28500000,Kathmandu,other,4.0,16.0,0,Blacktopped,8.0,3.0,3.0,1.0,North East
+40000000,Kathmandu,sanobharyang,5.0,13.0,0,Blacktopped,,,2.5,1.0,North
+19000000,Lalitpur,imadol,4.0,,1,Unknown,,,,1.0,North East
+11000000,Lalitpur,imadol,2.75,13.0,0,Unknown,2.0,1.0,1.0,1.0,East
+19200000,Lalitpur,imadol,3.0625,20.0,0,Blacktopped,4.0,5.0,3.0,1.0,East
+36000000,Kathmandu,other,5.5,13.0,0,Blacktopped,5.0,5.0,3.0,2.0,East
+20500000,Kathmandu,sitapaila,4.0,15.0,0,Gravelled,4.0,4.0,,1.0,South
+18000000,Kathmandu,sitapaila,3.1000000000000005,13.0,0,Gravelled,4.0,4.0,3.0,1.0,North
+72000000,Kathmandu,budhanilkantha,13.0,15.0,0,Blacktopped,5.0,5.0,3.0,4.0,East
+23000000,Kathmandu,tokha,4.0,13.0,0,Blacktopped,6.0,5.0,3.0,1.0,East
+19900000,Kathmandu,mandikatar,3.1000000000000005,13.0,0,Blacktopped,6.0,4.0,3.0,1.0,South East
+40000000,Kathmandu,samakhusi,4.0,14.0,0,Paved,7.0,8.0,4.0,2.0,East
+21500000,Kathmandu,bhangal,3.5,13.0,0,Gravelled,5.0,5.0,3.0,1.0,South
+34500000,Kathmandu,baneshwor,4.0,,1,Unknown,6.0,3.0,2.0,2.0,North East
+70000000,Kathmandu,basundhara,16.0,14.0,0,Blacktopped,4.0,4.0,2.0,4.0,West
+55000000,Kathmandu,other,6.200000000000001,32.81,0,Gravelled,,,,0.0,East
+65000000,Kathmandu,budhanilkantha,15.0,14.0,0,Blacktopped,5.0,5.0,3.0,4.0,South
+62000000,Kathmandu,dhumbarahi,8.0,13.0,0,Blacktopped,7.0,7.0,3.0,3.0,East
+5800000,Kathmandu,chabahil,10.0,18.0,0,Paved,,2.0,2.0,2.0,North
+25500000,Kathmandu,bafal,4.5,13.0,0,Blacktopped,,,3.5,0.0,North
+13500000,Kathmandu,other,2.5,12.0,0,Blacktopped,,,,1.0,South East
+28000000,Lalitpur,harisiddhi,5.75,20.0,0,Unknown,,,,0.0,South
+20000000,Kathmandu,gongabu,3.0,14.0,0,Gravelled,,,,2.0,East
+67500000,Kathmandu,budhanilkantha,14.0,15.0,0,Blacktopped,4.0,4.0,2.0,2.0,East
+32500000,Kathmandu,budhanilkantha,5.5,15.0,0,Gravelled,4.0,4.0,2.0,2.0,East
+35000000,Kathmandu,golfutar,7.0,15.0,0,Gravelled,4.0,4.0,2.0,2.0,East
+31000000,Kathmandu,budhanilkantha,4.2,14.0,0,Blacktopped,4.0,4.0,2.0,1.0,East
+32500000,Kathmandu,sukedhara,3.3,18.0,0,Blacktopped,4.0,4.0,2.0,1.0,East
+20000000,Kathmandu,mandikatar,3.1000000000000005,15.0,0,Blacktopped,4.0,4.0,3.0,1.0,East
+35000000,Kathmandu,sukedhara,4.5,15.0,0,Blacktopped,2.0,3.0,,4.0,East
+32500000,Kathmandu,golfutar,4.0,30.0,0,Blacktopped,4.0,3.0,3.0,1.0,East
+22000000,Kathmandu,budhanilkantha,5.0,15.0,0,Blacktopped,10.0,,3.0,0.0,North
+35000000,Kathmandu,budhanilkantha,6.0,33.0,0,Blacktopped,4.0,4.0,3.0,2.0,East
+26000000,Kathmandu,tokha,4.0,12.0,0,Gravelled,,,3.0,1.0,East
+26500000,Kathmandu,baniyatar,4.0,14.0,0,Blacktopped,,,3.0,1.0,South East
+11500000,Kathmandu,thankot,3.5,13.0,0,Blacktopped,,,,0.0,East
+60000000,Kathmandu,balkhu,5.1,,1,Unknown,,,4.0,0.0,South
+37000000,Kathmandu,banasthali,5.0,16.0,0,Blacktopped,7.0,6.0,4.0,1.0,South
+27000000,Bhaktapur,other,6.0,13.0,0,Blacktopped,,3.0,3.0,0.0,North
+6500000,Lalitpur,imadol,3.0,5.0,0,Gravelled,2.0,1.0,2.0,0.0,West
+27500000,Kathmandu,other,4.5,13.0,0,Blacktopped,7.0,,3.0,2.0,East
+18000000,Kathmandu,golfutar,3.0,13.0,0,Gravelled,6.0,4.0,3.0,2.0,East
+32000000,Kathmandu,other,3.25,,1,Unknown,8.0,4.0,,1.0,North
+38500000,Lalitpur,other,5.625,13.0,0,Blacktopped,4.0,4.0,3.0,3.0,North West
+35000000,Kathmandu,other,4.0,22.0,0,Blacktopped,4.0,4.0,4.0,1.0,East
+18200000,Kathmandu,kapan,3.0,13.0,0,Blacktopped,,,,0.0,East
+13500000,Kathmandu,pepsicola,2.5,13.0,0,Gravelled,4.0,3.0,3.0,1.0,South East
+32500000,Kathmandu,kapan,7.0,12.0,0,Blacktopped,6.0,5.0,3.0,5.0,East
+18000000,Kathmandu,other,3.3125,9.0,0,Paved,,3.0,3.0,1.0,East
+14500000,Lalitpur,other,3.0,13.0,0,Gravelled,,,,0.0,West
+45000000,Kathmandu,budhanilkantha,8.0,15.0,0,Soil Stabilized,,,,0.0,South
+49500000,Kathmandu,budhanilkantha,9.0,15.0,0,Blacktopped,,,,0.0,South
+70000000,Lalitpur,other,10.0,20.0,0,Blacktopped,3.0,3.0,2.0,4.0,East
+70000000,Kathmandu,other,9.5,20.0,0,Blacktopped,4.0,3.0,3.0,4.0,East
+25000000,Lalitpur,sanepa,4.0,20.0,0,Blacktopped,3.0,5.0,,1.0,East
+16000000,Lalitpur,imadol,4.0,10.0,0,Concrete,,4.0,4.0,1.0,East
+13500000,Lalitpur,imadol,2.75,10.0,0,Soil Stabilized,3.0,9.0,3.0,0.0,North East
+12000000,Lalitpur,imadol,3.0625,12.0,0,Soil Stabilized,2.0,1.0,1.0,0.0,North East
+27800000,Kathmandu,mandikatar,5.0,13.0,0,Gravelled,6.0,3.0,3.0,2.0,East
+36000000,Lalitpur,dhapakhel,6.5,20.0,0,Blacktopped,3.0,3.0,,2.0,East
+100000000,Kathmandu,other,13.5,13.0,0,Blacktopped,8.0,9.0,4.0,4.0,South
+60000000,Kathmandu,other,9.25,20.0,0,Blacktopped,6.0,3.0,,4.0,South
+65000000,Kathmandu,budhanilkantha,15.0,13.0,0,Soil Stabilized,5.0,5.0,3.0,3.0,South East
+56000000,Kathmandu,golfutar,10.0,20.0,0,Soil Stabilized,6.0,6.0,3.0,3.0,East
+44500000,Kathmandu,budhanilkantha,8.1,15.0,0,Blacktopped,6.0,5.0,3.0,3.0,South East
+85000000,Kathmandu,hattigauda,17.0,13.0,0,Soil Stabilized,5.0,5.0,,3.0,East
+38000000,Kathmandu,balaju,8.0,13.0,0,Blacktopped,,,,0.0,East
+19000000,Kathmandu,banasthali,3.125,10.0,0,Blacktopped,8.0,,3.0,0.0,South
+7500000,Kathmandu,kadaghari,2.5,4.0,0,Soil Stabilized,3.0,1.0,1.0,0.0,North
+47500000,Kathmandu,budhanilkantha,8.0,20.0,0,Blacktopped,5.0,4.0,,2.0,East
+25000000,Kathmandu,dhapasi,4.0,20.0,0,Blacktopped,3.0,3.0,,1.0,South
+22500000,Lalitpur,imadol,3.875,13.0,0,Gravelled,7.0,2.0,3.0,0.0,South
+35000000,Lalitpur,other,6.0,20.0,0,Blacktopped,5.0,4.0,,2.0,West
+50000000,Kathmandu,other,7.0,10.0,0,Concrete,7.0,4.0,2.0,1.0,South East
+25000000,Kathmandu,balaju,3.0,13.0,0,Gravelled,7.0,5.0,4.0,1.0,North
+16500000,Kathmandu,syuchatar,3.0625,14.0,0,Blacktopped,,,2.0,0.0,South East
+46000000,Kathmandu,other,7.0,13.0,0,Blacktopped,5.0,4.0,,2.0,South West
+30000000,Bhaktapur,other,7.5,15.0,0,Blacktopped,5.0,4.0,3.0,0.0,East
+28000000,Kathmandu,other,5.0,13.0,0,Gravelled,2.0,4.0,3.0,3.0,South
+35000000,Kathmandu,other,4.25,13.0,0,Blacktopped,,,,0.0,North
+49000000,Kathmandu,other,4.5,12.0,0,Blacktopped,,,,0.0,South
+21500000,Kathmandu,bhangal,3.5,13.0,0,Gravelled,5.0,5.0,3.0,1.0,East
+25500000,Kathmandu,budhanilkantha,5.0,20.0,0,Gravelled,7.0,5.0,3.0,1.0,East
+16500000,Kathmandu,gothatar,3.0625,13.0,0,Gravelled,8.0,,,0.0,North
+22000000,Kathmandu,bhangal,4.25,13.0,0,Gravelled,11.0,,,0.0,West
+10500000,Bhaktapur,other,4.0,10.0,0,Blacktopped,,,,0.0,South
+70000000,Kathmandu,dhumbarahi,12.0,14.0,0,Blacktopped,5.0,7.0,2.0,3.0,East
+39500000,Kathmandu,banasthali,5.75,20.0,0,Blacktopped,5.0,6.0,3.0,5.0,North
+18000000,Kathmandu,chabahil,5.25,12.0,0,Blacktopped,2.0,1.0,1.0,0.0,South
+22000000,Kathmandu,sitapaila,3.0,14.0,0,Unknown,3.0,4.0,3.0,1.0,East
+47000000,Kathmandu,sukedhara,6.0,13.0,0,Blacktopped,,6.0,,6.0,South
+22500000,Kathmandu,other,3.0,12.0,0,Gravelled,,4.0,,4.0,North
+130000000,Kathmandu,budhanilkantha,26.0,20.0,0,Blacktopped,6.0,7.0,2.0,10.0,North
+120000000,Kathmandu,other,12.125,20.0,0,Blacktopped,4.0,5.0,2.0,2.0,South East
+22000000,Kathmandu,kapan,5.0,14.0,0,Gravelled,6.0,5.0,3.0,1.0,East
+17000000,Lalitpur,tikathali,4.0,13.0,0,Gravelled,3.0,2.0,2.0,3.0,West
+30000000,Kathmandu,budhanilkantha,4.0,30.0,0,Blacktopped,10.0,8.0,4.0,2.0,South
+7000000,Kathmandu,other,3.0,10.0,0,Soil Stabilized,,,,0.0,West
+19000000,Lalitpur,other,4.0625,13.0,0,Gravelled,4.0,4.0,3.0,2.0,East
+18000000,Lalitpur,imadol,5.857560262965668,,1,Unknown,,4.0,4.0,0.0,South
+12000000,Kathmandu,tarkeshwor,2.6875,10.0,0,Gravelled,1.0,1.0,1.0,1.0,North West
+20000000,Kathmandu,jorpati,4.0,15.0,0,Unknown,,,,0.0,South
+17000000,Lalitpur,tikathali,3.0,13.0,0,Blacktopped,8.0,3.0,,0.0,South
+17000000,Kathmandu,tarkeshwor,3.0,10.0,0,Gravelled,,,,0.0,East
+8500000,Kathmandu,tarkeshwor,2.5,10.0,0,Unknown,4.0,,,0.0,South
+15500000,Lalitpur,harisiddhi,3.0,20.0,0,Gravelled,8.0,,3.0,0.0,North
+44000000,Kathmandu,samakhusi,4.0,15.0,0,Blacktopped,5.0,6.0,3.0,1.0,East
+100000000,Kathmandu,budhanilkantha,20.0,20.0,0,Blacktopped,6.0,6.0,3.0,10.0,North West
+96000000,Kathmandu,budhanilkantha,18.0,20.0,0,Blacktopped,5.0,7.0,3.0,0.0,South East
+28500000,Kathmandu,bhangal,4.5,20.0,0,Blacktopped,6.0,6.0,3.0,2.0,East
+22500000,Kathmandu,kadaghari,4.0,16.0,0,Blacktopped,,,,0.0,North
+41000000,Kathmandu,swayambhu,8.1,15.0,0,Blacktopped,,10.0,,2.0,East
+30000000,Kathmandu,samakhusi,5.0,13.0,0,Blacktopped,11.0,,4.0,2.0,North
+65000000,Kathmandu,maharajgunj,6.5,15.0,0,Blacktopped,5.0,6.0,3.0,3.0,East
+115000000,Kathmandu,other,18.0,13.0,0,Paved,4.0,4.0,3.0,4.0,North East
+35000000,Kathmandu,dhapasi,6.5,32.0,0,Blacktopped,6.0,4.0,3.0,8.0,West
+140000000,Kathmandu,other,23.0,26.0,0,Blacktopped,7.0,4.0,,3.0,East
+7500000,Bhaktapur,other,3.0,13.0,0,Gravelled,,,,0.0,South
+9500000,Kathmandu,naikap,2.75,10.0,0,Blacktopped,,,,0.0,East
+20000000,Kathmandu,bhangal,3.25,13.0,0,Blacktopped,,,,0.0,South East
+18000000,Kathmandu,hattigauda,3.0,16.0,0,Blacktopped,,,,0.0,South
+35000000,Kathmandu,hattigauda,7.0,15.0,0,Gravelled,,,,0.0,North
+17600000,Lalitpur,other,2.8125,13.0,0,Unknown,2.0,2.0,,1.0,North
+18500000,Kathmandu,kapan,3.5,13.0,0,Gravelled,,,,0.0,North
+25000000,Lalitpur,bhaisepati,5.5,12.0,0,Gravelled,,,3.0,0.0,South East
+33000000,Kathmandu,other,5.0,12.0,0,Blacktopped,5.0,4.0,4.0,1.0,East
+22500000,Kathmandu,samakhusi,3.0,13.0,0,Blacktopped,9.0,4.0,3.0,3.0,South
+27500000,Kathmandu,samakhusi,4.0,13.0,0,Blacktopped,6.0,3.0,3.0,3.0,West
+23800000,Lalitpur,imadol,4.0,13.0,0,Gravelled,6.0,3.0,3.0,1.0,South East
+18500000,Kathmandu,naikap,3.5,12.0,0,Unknown,8.0,,,0.0,West
+33000000,Kathmandu,other,6.25,12.0,0,Gravelled,12.0,,,0.0,North
+23000000,Kathmandu,swayambhu,4.0,12.0,0,Blacktopped,10.0,,3.0,0.0,South
+15500000,Kathmandu,other,3.0,12.0,0,Gravelled,7.0,,,0.0,South
+8500000,Bhaktapur,other,2.625,26.248,0,Soil Stabilized,,,,0.0,East
+19000000,Kathmandu,dhumbarahi,2.75,10.0,0,Blacktopped,,,,0.0,East
+29800000,Kathmandu,basundhara,5.5,15.0,0,Blacktopped,,,,0.0,West
+26200000,Kathmandu,budhanilkantha,6.25,13.0,0,Blacktopped,13.0,,,0.0,West
+4600000,Kathmandu,other,3.0,13.0,0,Soil Stabilized,,,1.0,0.0,North
+26500000,Lalitpur,nakkhu,4.0,16.0,0,Gravelled,4.0,4.0,3.0,1.0,South West
+41000000,Kathmandu,budhanilkantha,8.25,13.0,0,Blacktopped,5.0,4.0,2.0,2.0,East
+42000000,Kathmandu,basundhara,7.0,15.0,0,Blacktopped,11.0,,,0.0,West
+21500000,Kathmandu,kapan,3.25,16.0,0,Blacktopped,,,,0.0,North East
+25500000,Kathmandu,budhanilkantha,4.5,13.0,0,Blacktopped,6.0,4.0,3.0,2.0,East
+15000000,Kathmandu,kapan,3.0,10.0,0,Blacktopped,,,,0.0,East
+32000000,Kathmandu,other,4.0,13.0,0,Blacktopped,5.0,5.0,,2.0,East
+32000000,Kathmandu,pepsicola,4.25,30.0,0,Soil Stabilized,6.0,3.0,3.0,2.0,South
+11500000,Bhaktapur,other,3.1875,12.0,0,Gravelled,,,,0.0,North
+14000000,Kathmandu,gothatar,2.5,13.0,0,Gravelled,8.0,,3.0,0.0,West
+49500000,Lalitpur,other,9.0,16.0,0,Blacktopped,,,,0.0,East
+80000000,Lalitpur,other,9.0,20.0,0,Blacktopped,5.0,5.0,,4.0,East
+17000000,Kathmandu,kadaghari,3.0,12.0,0,Blacktopped,5.0,2.0,3.0,1.0,East
+10000000,Lalitpur,imadol,3.0,13.0,0,Blacktopped,2.0,2.0,1.0,1.0,North East
+30000000,Lalitpur,imadol,3.5,33.0,0,Blacktopped,9.0,5.0,4.0,3.0,North West
+22500000,Kathmandu,budhanilkantha,3.5,13.0,0,Paved,,3.0,3.0,2.0,East
+22000000,Kathmandu,kadaghari,5.0,15.0,0,Gravelled,11.0,,2.0,0.0,West
+36000000,Kathmandu,gothatar,6.75,20.0,0,Gravelled,,,,0.0,South
+13200000,Kathmandu,kadaghari,2.5,13.0,0,Gravelled,7.0,,2.0,0.0,North
+29000000,Kathmandu,kapan,4.25,32.0,0,Gravelled,,,4.0,0.0,North
+20500000,Kathmandu,sitapaila,5.0,20.0,0,Blacktopped,,,,0.0,West
+27000000,Kathmandu,other,3.5,,1,Unknown,3.0,4.0,,1.0,North
+12000000,Kathmandu,balaju,4.25,26.0,0,Blacktopped,,,,0.0,West
+19500000,Lalitpur,imadol,3.5,13.0,0,Gravelled,5.0,3.0,3.0,0.0,North
+19500000,Kathmandu,basundhara,4.25,13.0,0,Blacktopped,,,,0.0,North
+26500000,Kathmandu,kapan,4.0,13.0,0,Blacktopped,11.0,5.0,3.0,0.0,East
+25500000,Kathmandu,kapan,4.0,13.0,0,Blacktopped,11.0,,3.0,0.0,North
+29500000,Kathmandu,naikap,6.9375,15.0,0,Blacktopped,5.0,2.0,3.0,1.0,South
+23500000,Kathmandu,budhanilkantha,4.1,13.0,0,Blacktopped,,3.0,3.0,2.0,East
+15000000,Lalitpur,imadol,2.5,13.0,0,Gravelled,4.0,3.0,3.0,0.0,South
+19000000,Lalitpur,imadol,3.1875,10.0,0,Gravelled,4.0,3.0,3.0,0.0,South East
+15000000,Lalitpur,imadol,2.5,13.0,0,Gravelled,4.0,3.0,3.0,0.0,South
+23500000,Lalitpur,imadol,3.75,20.0,0,Gravelled,4.0,3.0,3.0,0.0,South
+18000000,Lalitpur,imadol,3.0,11.0,0,Gravelled,5.0,4.0,3.0,0.0,North West
+18500000,Lalitpur,imadol,3.25,13.0,0,Gravelled,3.0,3.0,3.0,2.0,South
+24500000,Kathmandu,tokha,4.5,10.0,0,Gravelled,7.0,3.0,3.0,0.0,South East
+33000000,Kathmandu,baneshwor,4.5,8.0,0,Gravelled,,,3.0,3.0,South
+4800000,Lalitpur,sanepa,3.0,13.0,0,Gravelled,2.0,1.0,1.0,1.0,West
+21500000,Bhaktapur,other,7.0,15.0,0,Gravelled,,,3.5,0.0,West
+26000000,Lalitpur,dhapakhel,5.25,12.0,0,Blacktopped,,,,0.0,South
+19500000,Lalitpur,other,3.6875,20.0,0,Gravelled,4.0,4.0,2.0,1.0,West
+51000000,Kathmandu,budhanilkantha,14.0,14.0,0,Blacktopped,5.0,5.0,2.0,0.0,East
+26500000,Lalitpur,nakkhu,4.0,16.0,0,Gravelled,4.0,4.0,2.0,1.0,East
+29500000,Lalitpur,other,4.0,,1,Unknown,5.0,3.0,,4.0,East
+15000000,Kathmandu,budhanilkantha,3.0,12.0,0,Soil Stabilized,2.0,3.0,3.0,1.0,West
+40000000,Kathmandu,other,3.0,20.0,0,Unknown,3.0,4.0,3.0,1.0,East
+17500000,Kathmandu,other,11.0,20.0,0,Gravelled,6.0,2.0,3.0,1.0,East
+90000000,Kathmandu,hattigauda,20.0,15.0,0,Blacktopped,6.0,6.0,3.0,4.0,East
+13500000,Kathmandu,manamaiju,2.5,10.0,0,Blacktopped,4.0,3.0,3.0,0.0,East
+11000000,Lalitpur,imadol,3.0,14.0,0,Gravelled,3.0,1.0,1.0,0.0,North
+70000000,Kathmandu,maharajgunj,9.0,13.0,0,Blacktopped,5.0,5.0,3.0,0.0,North
+17900000,Kathmandu,bhangal,3.5,14.0,0,Gravelled,5.0,5.0,3.0,1.0,East
+34500000,Kathmandu,bhangal,7.0,15.0,0,Blacktopped,5.0,5.0,3.0,2.0,South West
+41000000,Kathmandu,basundhara,7.0,20.0,0,Blacktopped,7.0,6.0,3.0,3.0,East
+18500000,Kathmandu,other,1.5,26.0,0,Blacktopped,7.0,4.0,4.0,0.0,East
+105000000,Kathmandu,budhanilkantha,32.0,20.0,0,Blacktopped,5.0,6.0,3.0,10.0,West
+36500000,Kathmandu,hattigauda,6.0,14.0,0,Blacktopped,9.0,10.0,5.0,2.0,South
+15000000,Kathmandu,other,3.0,10.0,0,Blacktopped,,,,0.0,South
+21000000,Kathmandu,bhangal,3.5,13.0,0,Gravelled,5.0,4.0,2.0,2.0,West
+38000000,Kathmandu,chabahil,8.0,14.0,0,Blacktopped,,,,0.0,North
+11000000,Kathmandu,kapan,2.5,12.0,0,Blacktopped,,,3.0,0.0,West
+7500000,Kathmandu,kapan,4.25,12.0,0,Gravelled,2.0,1.0,1.0,0.0,North
+17500000,Kathmandu,ramkot,3.2,,1,Unknown,7.0,3.0,3.0,0.0,East
+27000000,Kathmandu,swayambhu,9.0,,1,Unknown,,,,0.0,East
+13000000,Lalitpur,imadol,3.9375,13.0,0,Gravelled,2.0,1.0,1.0,0.0,East
+13000000,Kathmandu,other,3.5,13.0,0,Gravelled,,,,0.0,North
+8000000,Kathmandu,tarkeshwor,4.0,10.0,0,Unknown,7.0,3.0,,0.0,West
+17800000,Kathmandu,tokha,3.1000000000000005,12.0,0,Blacktopped,5.0,6.0,3.0,1.0,South
+21800000,Kathmandu,budhanilkantha,3.5,12.0,0,Blacktopped,5.0,6.0,3.0,1.0,North East
+29000000,Kathmandu,other,3.75,10.0,0,Blacktopped,,,,0.0,West
+23000000,Kathmandu,basundhara,3.1000000000000005,15.0,0,Gravelled,4.0,3.0,2.0,0.0,South
+29000000,Kathmandu,kadaghari,4.0,12.0,0,Blacktopped,5.0,,3.0,0.0,West
+70000000,Kathmandu,dhapasi,16.0,20.0,0,Blacktopped,3.0,4.0,2.0,4.0,North
+37500000,Kathmandu,other,4.5,22.0,0,Blacktopped,,,,0.0,North
+11500000,Kathmandu,kadaghari,4.25,12.0,0,Gravelled,,,,0.0,North
+12500000,Kathmandu,kadaghari,2.75,13.0,0,Gravelled,6.0,,,0.0,North
+42500000,Kathmandu,other,6.5,10.0,0,Blacktopped,6.0,,3.0,4.0,North
+25000000,Kathmandu,other,1.75,9.0,0,Blacktopped,,,,0.0,South
+22000000,Kathmandu,balaju,4.0,22.0,0,Gravelled,,,,0.0,South
+30000000,Kathmandu,pasikot,4.0,20.0,0,Unknown,5.0,4.0,3.0,2.0,West
+17500000,Lalitpur,imadol,3.0,13.0,0,Unknown,,,,0.0,South
+15000000,Lalitpur,imadol,2.5,13.0,0,Gravelled,,,,0.0,South
+76000000,Lalitpur,other,5.0,22.0,0,Unknown,,,,5.0,South East
+26000000,Lalitpur,bhaisepati,4.0,13.0,0,Blacktopped,5.0,4.0,,0.0,North
+29800000,Kathmandu,sukedhara,5.0,13.0,0,Blacktopped,11.0,,,0.0,North
+32000000,Kathmandu,baneshwor,6.0,12.0,0,Blacktopped,,,,0.0,South
+15000000,Lalitpur,other,1.0,40.0,0,Paved,,,,0.0,West
+11000000,Kathmandu,other,3.0,10.0,0,Soil Stabilized,,,,0.0,West
+17000000,Kathmandu,other,4.1,11.0,0,Unknown,6.0,3.0,2.0,2.0,South East
+35000000,Kathmandu,other,5.6875,20.0,0,Blacktopped,,,2.0,2.0,South East
+30000000,Lalitpur,sanepa,4.0,13.0,0,Blacktopped,4.0,4.0,3.0,2.0,North
+24000000,Kathmandu,sukedhara,3.75,13.0,0,Soil Stabilized,,,,0.0,North
+4000000,Kathmandu,other,1.0,10.0,0,Blacktopped,,,,0.0,South
+21000000,Kathmandu,other,3.5625,15.0,0,Unknown,,,3.0,0.0,West
+22500000,Kathmandu,banasthali,3.625,13.0,0,Gravelled,,,2.0,0.0,West
+115000000,Kathmandu,budhanilkantha,32.0,14.0,0,Blacktopped,,,3.0,0.0,East
+28000000,Kathmandu,budhanilkantha,4.0,15.0,0,Gravelled,,,,0.0,South
+10000000,Lalitpur,other,5.0,12.0,0,Soil Stabilized,,,,0.0,West
+25000000,Lalitpur,other,8.0,14.0,0,Gravelled,,,,0.0,West
+24000000,Kathmandu,bhangal,4.0,15.0,0,Blacktopped,6.0,6.0,3.0,1.0,North West
+24000000,Kathmandu,bhangal,4.0,14.0,0,Blacktopped,6.0,6.0,3.0,1.0,South East
+21000000,Lalitpur,imadol,3.0,13.0,0,Blacktopped,5.0,3.0,3.0,3.0,East
+12500000,Lalitpur,harisiddhi,3.0,13.0,0,Gravelled,,,2.0,0.0,East
+27500000,Kathmandu,tokha,4.0,26.0,0,Gravelled,5.0,3.0,3.0,0.0,South
+24000000,Kathmandu,jorpati,4.0,15.0,0,Blacktopped,,,3.0,0.0,South
+24000000,Kathmandu,other,4.0,13.0,0,Blacktopped,11.0,3.0,3.0,0.0,North
+24500000,Kathmandu,other,3.3,12.0,0,Unknown,7.0,4.0,,0.0,West
+28500000,Lalitpur,bhaisepati,4.5,18.0,0,Blacktopped,3.0,5.0,3.0,1.0,South West
+62000000,Kathmandu,budhanilkantha,10.0,15.0,0,Blacktopped,4.0,6.0,3.0,4.0,East
+42500000,Kathmandu,basundhara,6.0,15.0,0,Blacktopped,6.0,6.0,4.0,2.0,South
+24500000,Kathmandu,hattigauda,4.0,30.0,0,Gravelled,5.0,5.0,3.0,1.0,East
+45000000,Kathmandu,basundhara,8.0,15.0,0,Blacktopped,6.0,6.0,3.0,2.0,South West
+33000000,Kathmandu,hattigauda,6.5,18.0,0,Blacktopped,,,,3.0,South West
+80000000,Kathmandu,other,10.875,12.0,0,Blacktopped,,,,0.0,South
+46500000,Lalitpur,other,4.0,21.0,0,Blacktopped,,,2.0,0.0,East
+34000000,Kathmandu,baluwatar,4.0,15.0,0,Blacktopped,5.0,,3.0,0.0,South
+21500000,Kathmandu,jorpati,7.888970051132214,12.0,0,Blacktopped,4.0,3.0,3.0,1.0,East
+15900000,Kathmandu,other,3.0,8.0,0,Soil Stabilized,5.0,3.0,3.0,0.0,West
+23500000,Kathmandu,basundhara,3.25,15.0,0,Blacktopped,,,,0.0,East
+42000000,Kathmandu,sukedhara,4.0,20.0,0,Blacktopped,,,2.5,0.0,North
+14000000,Bhaktapur,other,5.25,13.0,0,Gravelled,,,,0.0,West
+8500000,Kathmandu,other,3.25,10.0,0,Gravelled,2.0,1.0,1.0,0.0,West
+150000000,Lalitpur,sanepa,17.0,20.0,0,Blacktopped,10.0,10.0,4.5,0.0,South
+12500000,Kathmandu,dhapasi,3.25,13.0,0,Soil Stabilized,,,,0.0,East
+18000000,Lalitpur,nakkhu,3.0,13.0,0,Soil Stabilized,4.0,5.0,3.0,1.0,North
+46000000,Kathmandu,baluwatar,8.0,13.0,0,Blacktopped,,,,0.0,South West
+33000000,Lalitpur,nakkhu,5.25,13.0,0,Soil Stabilized,,,3.0,2.0,North
+19000000,Kathmandu,other,3.2,,1,Unknown,6.0,3.0,3.0,1.0,North East
+30500000,Kathmandu,budhanilkantha,5.0,15.0,0,Blacktopped,4.0,4.0,3.0,2.0,North East
+21000000,Kathmandu,sukedhara,3.0,14.0,0,Blacktopped,6.0,3.0,2.0,2.0,North
+22500000,Lalitpur,tikathali,3.5,12.0,0,Blacktopped,6.0,3.0,3.0,1.0,East
+33000000,Kathmandu,budhanilkantha,3.9375,20.0,0,Blacktopped,3.0,4.0,3.0,1.0,East
+55000000,Kathmandu,other,8.0,15.0,0,Gravelled,10.0,5.0,,5.0,South
+40000000,Kathmandu,sukedhara,6.0,15.0,0,Gravelled,5.0,4.0,2.5,0.0,South
+10600000,Kathmandu,kapan,3.0,10.0,0,Unknown,2.0,1.0,1.0,1.0,South
+19000000,Lalitpur,bhaisepati,5.551497443389335,15.0,0,Gravelled,4.0,5.0,3.0,1.0,East
+150000000,Lalitpur,sanepa,17.0,20.0,0,Unknown,,,5.0,0.0,South
+39000000,Kathmandu,basundhara,5.0,14.0,0,Unknown,5.0,2.0,3.0,0.0,South
+39000000,Kathmandu,budhanilkantha,10.0,13.0,0,Unknown,4.0,4.0,2.0,3.0,South
+26000000,Kathmandu,budhanilkantha,6.375,16.0,0,Unknown,,,,0.0,North East
+33000000,Kathmandu,other,7.0,20.0,0,Unknown,,,4.0,0.0,East
+24500000,Kathmandu,bhangal,4.0,14.0,0,Unknown,,,,0.0,South East
+61500000,Kathmandu,hattigauda,18.0,15.0,0,Unknown,,,,0.0,South
+70000000,Kathmandu,banasthali,10.0,12.0,0,Unknown,4.0,5.0,3.0,0.0,South
+35000000,Kathmandu,budhanilkantha,8.31263696128561,12.0,0,Blacktopped,5.0,4.0,3.0,5.0,East
+25000000,Kathmandu,banasthali,4.0,16.0,0,Gravelled,6.0,,,1.0,North East
+16000000,Lalitpur,tikathali,3.0,13.0,0,Gravelled,,,,1.0,North
+10500000,Kathmandu,other,3.2,12.0,0,Gravelled,2.0,1.0,1.0,1.0,South West
+12500000,Kathmandu,kapan,3.0,10.0,0,Gravelled,3.0,3.0,3.0,0.0,North
+13500000,Kathmandu,bafal,2.5,12.0,0,Unknown,,2.0,,0.0,East
+142500000,Kathmandu,budhanilkantha,7.0,22.0,0,Blacktopped,,,,0.0,South
+19500000,Lalitpur,other,4.0,14.0,0,Unknown,6.0,5.0,3.0,0.0,South
+97500000,Lalitpur,bhaisepati,24.0,20.0,0,Soil Stabilized,3.0,,2.0,0.0,East
+38000000,Kathmandu,kalanki,6.1,14.0,0,Unknown,7.0,4.0,3.0,0.0,East
+29500000,Kathmandu,sitapaila,7.0,20.0,0,Unknown,4.0,3.0,3.0,0.0,South East
+14000000,Kathmandu,tokha,4.0,12.0,0,Soil Stabilized,6.0,,,0.0,North
+43500000,Kathmandu,other,3.8500000000000005,20.0,0,Unknown,,,3.0,0.0,West
+22000000,Kathmandu,other,3.25,20.0,0,Unknown,10.0,3.0,3.0,0.0,South
+29500000,Lalitpur,other,6.0,18.0,0,Blacktopped,3.0,2.0,3.0,1.0,West
+45000000,Kathmandu,dhumbarahi,7.0,12.0,0,Soil Stabilized,5.0,5.0,,3.0,South
+22500000,Bhaktapur,other,4.0,20.0,0,Unknown,12.0,4.0,4.0,0.0,South East
+18000000,Kathmandu,sitapaila,3.5,13.0,0,Unknown,3.0,4.0,3.0,0.0,South
+34500000,Kathmandu,sukedhara,6.299999999999999,12.0,0,Unknown,9.0,4.0,4.0,0.0,East
+72500000,Kathmandu,basundhara,14.0,20.0,0,Unknown,7.0,6.0,,0.0,South West
+11500000,Kathmandu,tokha,3.0,13.0,0,Gravelled,2.0,1.0,1.0,0.0,North
+27500000,Kathmandu,other,5.0,13.0,0,Unknown,9.0,7.0,,0.0,North
+31500000,Kathmandu,other,4.0,20.0,0,Unknown,4.0,4.0,,1.0,West
+170000000,Kathmandu,sukedhara,19.0,20.0,0,Unknown,,,,0.0,North
+7700000,Kathmandu,baneshwor,6.25,14.0,0,Unknown,,2.0,2.0,1.0,South
+37500000,Kathmandu,basundhara,5.0,14.0,0,Blacktopped,2.0,3.0,3.0,0.0,North
+32500000,Kathmandu,bhangal,4.5,26.0,0,Paved,4.0,3.0,3.0,1.0,South
+17500000,Kathmandu,pasikot,4.0,16.0,0,Unknown,,,3.0,0.0,West
+37500000,Kathmandu,hattigauda,6.0,20.0,0,Unknown,,,3.0,0.0,South
+18000000,Kathmandu,hattigauda,3.0,13.0,0,Unknown,,,3.0,0.0,South
+13800000,Kathmandu,pasikot,4.75,12.0,0,Soil Stabilized,2.0,1.0,,0.0,East
+45000000,Kathmandu,other,7.125,20.0,0,Paved,4.0,,,2.0,South
+57500000,Kathmandu,budhanilkantha,7.0,20.0,0,Unknown,4.0,6.0,3.0,0.0,South
+29000000,Kathmandu,other,3.375,20.0,0,Blacktopped,8.0,4.0,3.0,1.0,West
+17800000,Kathmandu,budhanilkantha,3.25,15.0,0,Gravelled,7.0,,2.0,0.0,North
+29000000,Kathmandu,golfutar,4.0,15.0,0,Blacktopped,5.0,3.0,2.5,0.0,South West
+6750000,Kathmandu,kalanki,13.375,15.0,0,Blacktopped,7.0,5.0,3.0,3.0,North East
+51000000,Kathmandu,mandikatar,8.0,15.0,0,Blacktopped,,,3.0,0.0,South
+29000000,Kathmandu,budhanilkantha,5.1875,20.0,0,Gravelled,,,3.0,0.0,North East
+75000000,Bhaktapur,other,6.5,20.0,0,Blacktopped,,,5.0,0.0,South
+26500000,Kathmandu,basundhara,3.5,12.0,0,Unknown,,,3.0,0.0,East
+41000000,Kathmandu,balkhu,4.0,12.0,0,Blacktopped,,,3.0,0.0,East
+30000000,Kathmandu,basundhara,6.0,12.0,0,Unknown,,,3.0,0.0,East
+14200000,Kathmandu,tokha,3.25,13.0,0,Unknown,4.0,2.0,2.0,0.0,West
+17500000,Kathmandu,dhapasi,3.5,13.0,0,Unknown,,,3.0,0.0,North East
+20000000,Kathmandu,other,4.0,13.0,0,Blacktopped,,,2.0,0.0,South
+15000000,Kathmandu,kapan,5.0,11.0,0,Unknown,2.0,1.0,1.0,0.0,South
+25000000,Kathmandu,other,3.8125,11.0,0,Blacktopped,6.0,3.0,,0.0,North
+70000000,Kathmandu,maharajgunj,13.0,14.0,0,Gravelled,13.0,,4.5,0.0,South East
+16500000,Kathmandu,baniyatar,3.1000000000000005,10.0,0,Blacktopped,6.0,3.0,3.0,0.0,South
+53000000,Kathmandu,tokha,7.5,15.0,0,Blacktopped,6.0,4.0,3.0,3.0,West
+43000000,Kathmandu,tokha,8.0,12.0,0,Gravelled,6.0,5.0,3.0,3.0,South East
+21500000,Bhaktapur,other,6.0,20.0,0,Unknown,9.0,1.0,3.0,1.0,West
+24500000,Kathmandu,other,3.5,13.124,0,Soil Stabilized,4.0,3.0,2.0,2.0,East
+80000000,Kathmandu,maharajgunj,8.0,29.529,0,Soil Stabilized,,6.0,4.0,0.0,East
+33500000,Kathmandu,baluwatar,5.0,20.0,0,Blacktopped,,,3.0,1.0,East
+32000000,Kathmandu,baniyatar,5.0,10.0,0,Blacktopped,9.0,4.0,,0.0,East
+14000000,Kathmandu,jorpati,2.5,10.0,0,Unknown,,,3.0,1.0,East
+35000000,Kathmandu,baniyatar,4.0,16.0,0,Blacktopped,10.0,3.0,3.0,0.0,North
+25500000,Lalitpur,nakkhu,4.2,14.0,0,Gravelled,4.0,4.0,2.5,0.0,North West
+24000000,Lalitpur,other,4.0,,1,Unknown,12.0,4.0,3.0,4.0,South East
+18700000,Kathmandu,dhapasi,5.25,7.0,0,Unknown,1.0,1.0,3.0,1.0,East
+16500000,Lalitpur,imadol,3.5,13.0,0,Blacktopped,5.0,3.0,3.0,0.0,South
+25000000,Kathmandu,other,3.0,13.0,0,Unknown,,,4.0,0.0,West
+31800000,Kathmandu,sukedhara,5.1,14.0,0,Blacktopped,10.0,,3.0,0.0,East
+27500000,Kathmandu,sukedhara,4.0,13.0,0,Gravelled,,,,0.0,North
+26000000,Kathmandu,tokha,4.1,15.0,0,Blacktopped,,,3.0,0.0,West
+9500000,Kathmandu,other,4.0,15.0,0,Soil Stabilized,4.0,,,0.0,South
+15000000,Kathmandu,kapan,3.0,13.0,0,Blacktopped,,,,0.0,West
+150000000,Kathmandu,other,6.5,20.0,0,Unknown,,,3.5,0.0,North
+42500000,Kathmandu,budhanilkantha,5.5,20.0,0,Unknown,5.0,4.0,,0.0,South West
+60000000,Kathmandu,tokha,9.0,13.0,0,Unknown,,,3.0,3.0,East
+40000000,Kathmandu,other,6.1,20.0,0,Paved,,,2.5,0.0,West
+29500000,Kathmandu,other,3.75,,1,Unknown,,,,0.0,East
+19000000,Kathmandu,sukedhara,3.1000000000000005,24.0,0,Blacktopped,3.0,2.0,2.0,0.0,South West
+32500000,Kathmandu,basundhara,5.5,16.0,0,Gravelled,4.0,3.0,,0.0,North West
+44500000,Lalitpur,bhaisepati,6.5,16.0,0,Gravelled,5.0,5.0,3.0,0.0,North
+32000000,Kathmandu,hattigauda,5.0,15.0,0,Gravelled,5.0,4.0,3.0,0.0,South
+28500000,Kathmandu,golfutar,4.3125,12.0,0,Gravelled,5.0,,3.0,0.0,North East
+26000000,Kathmandu,basundhara,4.3,12.0,0,Blacktopped,5.0,3.0,3.0,0.0,East
+9500000,Kathmandu,other,3.2,15.0,0,Soil Stabilized,4.0,2.0,2.0,0.0,West
+25000000,Kathmandu,sitapaila,5.0,13.0,0,Blacktopped,6.0,4.0,3.0,0.0,North
+17500000,Kathmandu,thankot,4.0,16.0,0,Blacktopped,5.0,2.0,3.0,0.0,South
+40000000,Kathmandu,syuchatar,20.0,16.0,0,Blacktopped,,,,0.0,South
+6500000,Kathmandu,other,2.5,10.0,0,Soil Stabilized,3.0,1.0,1.0,0.0,West
+12500000,Kathmandu,kadaghari,3.0,13.0,0,Gravelled,3.0,1.0,1.0,1.0,North East
+70000000,Kathmandu,maharajgunj,15.0,12.0,0,Blacktopped,7.0,5.0,3.0,8.0,East
+14200000,Lalitpur,imadol,3.5,20.0,0,Gravelled,2.0,1.0,1.0,4.0,East
+30000000,Kathmandu,other,6.0,10.0,0,Unknown,,,3.0,0.0,South East
+12800000,Kathmandu,budhanilkantha,3.2,12.0,0,Gravelled,2.0,1.0,1.0,2.0,West
+25000000,Kathmandu,manamaiju,5.5,13.0,0,Unknown,,,3.0,0.0,West
+12500000,Kathmandu,gongabu,3.25,10.0,0,Unknown,,,1.0,1.0,East
+23000000,Kathmandu,other,4.0,12.0,0,Unknown,,,3.0,0.0,South
+15000000,Kathmandu,other,2.0,20.0,0,Unknown,,,,0.0,South East
+25000000,Kathmandu,budhanilkantha,4.0,13.0,0,Unknown,,,,1.0,South East
+39000000,Kathmandu,jorpati,3.0,36.091,0,Unknown,9.0,4.0,5.0,0.0,East
+20500000,Lalitpur,other,4.0,10.0,0,Gravelled,,,3.0,0.0,South
+27500000,Kathmandu,budhanilkantha,4.25,13.0,0,Blacktopped,10.0,3.0,3.0,2.0,South
+22835000,Kathmandu,balkhu,3.375,20.0,0,Unknown,4.0,3.0,,0.0,West
+16500000,Kathmandu,jorpati,3.0,10.0,0,Gravelled,9.0,3.0,3.0,0.0,South West
+32000000,Kathmandu,budhanilkantha,5.25,13.0,0,Blacktopped,5.0,4.0,3.0,2.0,South East
+42000000,Lalitpur,dhapakhel,11.0,,1,Blacktopped,6.0,5.0,4.0,5.0,South West
+66000000,Kathmandu,budhanilkantha,8.3,40.0,0,Blacktopped,,,3.0,0.0,East
+17000000,Kathmandu,dhapasi,3.1000000000000005,13.0,0,Blacktopped,4.0,3.0,3.0,0.0,East
+19500000,Bhaktapur,other,3.5,20.0,0,Soil Stabilized,10.0,,4.0,0.0,East
+55000000,Kathmandu,other,9.934258582907232,,1,Unknown,2.0,3.0,,0.0,North East
+65000000,Kathmandu,other,12.0,13.0,0,Unknown,5.0,6.0,,0.0,North West
+28000000,Kathmandu,other,6.5,13.0,0,Unknown,6.0,4.0,,0.0,South
+23000000,Kathmandu,sitapaila,5.625,20.0,0,Unknown,4.0,3.0,3.0,0.0,South
+35000000,Lalitpur,other,3.0,20.0,0,Unknown,5.0,4.0,3.0,0.0,South
+70000000,Lalitpur,bhaisepati,10.0,13.0,0,Unknown,5.0,5.0,3.0,4.0,South West
+80000000,Kathmandu,budhanilkantha,14.75,13.0,0,Unknown,6.0,7.0,,4.0,South East
+22500000,Lalitpur,imadol,3.3,13.0,0,Unknown,7.0,4.0,3.0,0.0,South West
+60000000,Lalitpur,other,10.0,20.0,0,Unknown,5.0,5.0,3.0,0.0,South
+22700000,Kathmandu,thulo bharyang,3.5,12.0,0,Gravelled,5.0,2.0,3.0,0.0,West
+19800000,Kathmandu,basundhara,3.5,12.0,0,Gravelled,9.0,,3.0,0.0,South East
+33500000,Kathmandu,other,6.0,14.0,0,Soil Stabilized,7.0,3.0,3.0,0.0,East
+52500000,Kathmandu,baneshwor,5.0,,1,Unknown,,,3.0,0.0,West
+15100000,Lalitpur,other,3.2,,1,Unknown,,,2.0,0.0,North
+25000000,Kathmandu,budhanilkantha,4.5,13.0,0,Soil Stabilized,6.0,4.0,3.0,3.0,West
+17000000,Kathmandu,sitapaila,3.1000000000000005,,1,Unknown,4.0,4.0,3.0,0.0,North
+25500000,Kathmandu,samakhusi,3.3125,,1,Unknown,5.0,2.0,3.0,2.0,North
+22500000,Kathmandu,gongabu,3.5,,1,Unknown,,,3.0,0.0,North
+34500000,Kathmandu,samakhusi,4.2,19.686,0,Unknown,10.0,,3.0,0.0,South
+52500000,Kathmandu,sukedhara,15.0,13.0,0,Gravelled,5.0,4.0,3.0,4.0,South
+20500000,Kathmandu,other,5.0,14.0,0,Gravelled,7.0,5.0,,0.0,South East
+39077000,Lalitpur,bhaisepati,8.5,16.0,0,Concrete,4.0,4.0,3.0,1.0,South
+37500000,Lalitpur,other,6.25,13.0,0,Unknown,6.0,5.0,4.0,0.0,South West
+31000000,Kathmandu,other,4.0,14.0,0,Gravelled,8.0,3.0,4.0,1.0,South West
+27000000,Lalitpur,other,3.375,22.0,0,Blacktopped,5.0,3.0,3.0,0.0,West
+21500000,Lalitpur,dhapakhel,4.5,10.0,0,Unknown,,,3.0,0.0,South West
+25500000,Bhaktapur,other,5.0,10.0,0,Unknown,,,4.0,0.0,South West
+40000000,Lalitpur,other,8.0,20.0,0,Unknown,4.0,2.0,3.0,2.0,East
+20000000,Kathmandu,kapan,4.2,12.0,0,Gravelled,,,3.0,0.0,East
+32500000,Kathmandu,tokha,6.875,13.0,0,Gravelled,,,3.0,0.0,East
+45000000,Kathmandu,budhanilkantha,8.0,20.0,0,Gravelled,,,3.0,0.0,East
+21500000,Kathmandu,budhanilkantha,4.0,13.124,0,Blacktopped,4.0,3.0,3.0,0.0,West
+70000000,Kathmandu,other,16.0,20.0,0,Blacktopped,,,3.0,5.0,South
+47500000,Kathmandu,budhanilkantha,8.0,16.0,0,Gravelled,,,,4.0,West
+11400000,Kathmandu,jorpati,3.0,13.0,0,Gravelled,,,1.0,0.0,South
+11400000,Kathmandu,chabahil,2.5625,10.0,0,Soil Stabilized,,,3.0,0.0,South
+12000000,Kathmandu,jorpati,3.2,12.0,0,Soil Stabilized,4.0,,1.0,0.0,East
+180000000,Kathmandu,maharajgunj,56.0,13.0,0,Unknown,,,3.0,0.0,South East
+14500000,Lalitpur,tikathali,3.1000000000000005,10.0,0,Unknown,10.0,,3.0,4.0,East
+36500000,Kathmandu,maharajgunj,4.0,13.0,0,Unknown,3.0,4.0,,0.0,North East
+24000000,Kathmandu,kapan,4.0,16.0,0,Soil Stabilized,7.0,,3.0,4.0,South
+20400000,Kathmandu,kapan,4.0,20.0,0,Blacktopped,11.0,,3.0,4.0,South
+16000000,Kathmandu,other,3.1000000000000005,14.0,0,Gravelled,7.0,6.0,5.0,4.0,South East
+9000000,Lalitpur,tikathali,3.2,10.0,0,Soil Stabilized,4.0,1.0,1.0,0.0,West
+13000000,Kathmandu,tokha,4.0,15.0,0,Soil Stabilized,2.0,1.0,,0.0,West
+19500000,Kathmandu,basundhara,2.75,12.0,0,Paved,3.0,3.0,3.0,1.0,South East
+17000000,Kathmandu,kapan,3.2,13.0,0,Blacktopped,4.0,3.0,3.0,4.0,East
+38000000,Kathmandu,dhumbarahi,7.0,10.0,0,Unknown,10.0,,,3.0,South
+20000000,Kathmandu,kapan,3.5,13.0,0,Unknown,1.0,1.0,3.0,1.0,West
+25000000,Lalitpur,harisiddhi,5.5,,1,Unknown,3.0,3.0,2.0,1.0,South West
+17500000,Kathmandu,pasikot,3.5,12.0,0,Unknown,6.0,2.0,3.0,1.0,North
+25000000,Kathmandu,bhangal,4.0,13.0,0,Unknown,4.0,3.0,3.0,0.0,East
+59900000,Kathmandu,golfutar,16.0,26.0,0,Gravelled,5.0,,3.0,4.0,North
+29900000,Kathmandu,budhanilkantha,4.1,,1,Unknown,10.0,,3.0,3.0,East
+55000000,Kathmandu,baneshwor,8.2,24.0,0,Gravelled,,,2.0,0.0,East
+26500000,Kathmandu,bafal,4.5,13.0,0,Gravelled,4.0,,3.0,0.0,West
+32500000,Kathmandu,dhumbarahi,4.375,13.0,0,Gravelled,8.0,6.0,3.0,4.0,South
+21500000,Kathmandu,other,3.4375,14.0,0,Gravelled,7.0,4.0,4.0,1.0,South West
+38000000,Kathmandu,other,7.0,15.0,0,Unknown,8.0,4.0,4.0,1.0,North West
+25000000,Kathmandu,dhapasi,4.75,12.0,0,Unknown,7.0,3.0,4.0,1.0,North
+24000000,Kathmandu,other,3.0,20.0,0,Unknown,15.0,5.0,4.0,0.0,North
+17000000,Kathmandu,tokha,3.5,20.0,0,Gravelled,8.0,4.0,4.0,0.0,West
+26000000,Kathmandu,gongabu,4.3,16.0,0,Unknown,5.0,3.0,3.0,2.0,North
+29000000,Kathmandu,budhanilkantha,4.0,14.0,0,Unknown,6.0,3.0,,0.0,South
+13500000,Kathmandu,kalanki,3.3125,12.0,0,Unknown,3.0,2.0,3.0,1.0,South West
+22800000,Kathmandu,budhanilkantha,4.0,20.0,0,Unknown,6.0,2.0,3.0,0.0,East
+27500000,Kathmandu,sukedhara,4.0,12.0,0,Unknown,6.0,4.0,4.0,0.0,South
+22500000,Kathmandu,mandikatar,3.1300000000000003,12.0,0,Unknown,4.0,3.0,3.0,0.0,East
+15500000,Kathmandu,kalanki,3.5,13.0,0,Unknown,7.0,2.0,,0.0,West
+30000000,Kathmandu,hattigauda,6.5,15.0,0,Unknown,5.0,,3.0,0.0,West
+51500000,Kathmandu,baluwatar,6.0,12.0,0,Unknown,6.0,3.0,3.0,0.0,North East
+33000000,Kathmandu,sukedhara,5.0,15.0,0,Unknown,11.0,,3.0,0.0,East
+40000000,Kathmandu,dhumbarahi,7.0,13.0,0,Unknown,12.0,,4.0,4.0,East
+18200000,Kathmandu,bhangal,3.1000000000000005,13.0,0,Unknown,9.0,,3.0,3.0,South
+17700000,Kathmandu,budhanilkantha,3.5,13.0,0,Unknown,12.0,,4.0,0.0,East
+17000000,Kathmandu,kapan,3.0,13.0,0,Unknown,7.0,,,0.0,East
+29800000,Kathmandu,budhanilkantha,6.0,13.0,0,Unknown,10.0,,3.0,3.0,West
+21000000,Kathmandu,budhanilkantha,3.5,13.0,0,Unknown,9.0,,3.0,0.0,North West
+34000000,Kathmandu,budhanilkantha,6.0,13.0,0,Unknown,6.0,3.0,3.0,4.0,South East
+19900000,Kathmandu,basundhara,3.0,12.0,0,Unknown,3.0,3.0,,0.0,South West
+16800000,Kathmandu,budhanilkantha,3.0,13.0,0,Unknown,10.0,,3.0,0.0,South West
+63000000,Kathmandu,other,12.875,13.0,0,Unknown,9.0,4.0,4.0,4.0,South
+12500000,Lalitpur,dhapakhel,3.0,10.0,0,Unknown,3.0,2.0,3.0,3.0,South
+14200000,Kathmandu,balaju,3.625,13.0,0,Unknown,5.0,2.0,2.0,3.0,North West
+20000000,Lalitpur,other,3.0625,16.0,0,Unknown,5.0,4.0,3.0,3.0,North
+19500000,Kathmandu,other,3.2,13.0,0,Unknown,5.0,3.0,3.0,2.0,East
+21000000,Kathmandu,swayambhu,3.1000000000000005,18.0,0,Unknown,4.0,2.0,2.0,2.0,South
+100000000,Kathmandu,other,10.1,20.0,0,Unknown,5.0,2.0,3.0,4.0,West
+22500000,Kathmandu,samakhusi,3.0625,10.0,0,Unknown,6.0,4.0,4.0,3.0,North
+37000000,Kathmandu,chabahil,4.0,12.0,0,Unknown,5.0,4.0,3.0,4.0,South West
+19000000,Kathmandu,ramkot,3.875,20.0,0,Unknown,4.0,3.0,3.0,4.0,East
+45000000,Kathmandu,sitapaila,9.0,12.0,0,Unknown,5.0,5.0,3.0,4.0,East
+16500000,Kathmandu,tarkeshwor,4.0,12.0,0,Unknown,6.0,3.0,3.0,3.0,South
+88000000,Kathmandu,sukedhara,15.625,20.0,0,Unknown,,,3.0,0.0,West
+29000000,Kathmandu,gongabu,4.2,10.0,0,Unknown,10.0,6.0,5.0,4.0,West
+55000000,Kathmandu,other,7.0,20.0,0,Unknown,,,4.0,0.0,North
+36000000,Kathmandu,kadaghari,3.2,13.0,0,Unknown,6.0,4.0,3.5,3.0,South East
+24000000,Kathmandu,pepsicola,3.2,13.0,0,Unknown,10.0,6.0,3.0,4.0,East
+12000000,Kathmandu,kadaghari,3.0,13.0,0,Unknown,4.0,1.0,1.0,2.0,East
+45000000,Kathmandu,balaju,4.125,,1,Unknown,12.0,4.0,4.0,5.0,North
+15000000,Kathmandu,other,3.2,10.0,0,Unknown,3.0,3.0,3.0,2.0,South
+20000000,Kathmandu,sitapaila,5.0,13.0,0,Unknown,4.0,2.0,3.0,0.0,East
+16000000,Lalitpur,imadol,3.0,13.0,0,Unknown,4.0,4.0,3.0,2.0,South East
+37500000,Kathmandu,other,2.875,12.0,0,Unknown,4.0,4.0,6.0,4.0,East
+31000000,Kathmandu,gongabu,2.2,9.0,0,Unknown,9.0,9.0,4.0,3.0,North
+26000000,Kathmandu,sanobharyang,4.125,12.0,0,Unknown,4.0,5.0,3.0,3.0,East
+25000000,Lalitpur,dhapakhel,4.75,13.0,0,Unknown,4.0,3.0,3.0,1.0,South
+28500000,Kathmandu,budhanilkantha,5.25,18.0,0,Unknown,3.0,3.0,2.0,1.0,South West
+14500000,Lalitpur,other,5.1875,13.0,0,Unknown,4.0,3.0,2.0,1.0,South East
+27500000,Kathmandu,other,5.1875,13.0,0,Unknown,6.0,4.0,3.0,1.0,South East
+30000000,Kathmandu,other,1.9375,32.0,0,Unknown,,3.0,5.0,0.0,West
+65000000,Kathmandu,other,12.0,13.0,0,Unknown,5.0,6.0,3.0,0.0,North West
+235000000,Kathmandu,other,33.0,16.0,0,Unknown,10.0,10.0,,0.0,East
+47500000,Kathmandu,maharajgunj,3.0625,36.091,0,Unknown,10.0,6.0,,0.0,East
+35000000,Kathmandu,chabahil,4.5,20.0,0,Unknown,10.0,4.0,3.0,0.0,West
+20000000,Kathmandu,syuchatar,3.75,20.0,0,Unknown,5.0,3.0,3.0,0.0,North
+49500000,Kathmandu,balkhu,9.0,10.0,0,Unknown,7.0,7.0,3.0,0.0,South
+18000000,Kathmandu,other,6.0,20.0,0,Unknown,4.0,4.0,2.0,0.0,South East
+6000000,Kathmandu,baneshwor,9.5,20.0,0,Unknown,,,,0.0,South
+43500000,Kathmandu,other,3.5625,20.0,0,Unknown,6.0,,3.0,0.0,West
+35000000,Bhaktapur,other,7.1,14.0,0,Unknown,14.0,4.0,3.0,0.0,East
+60000000,Kathmandu,other,12.0,13.0,0,Unknown,,,3.0,0.0,East
+13000000,Kathmandu,swayambhu,4.8,16.0,0,Unknown,4.0,2.0,,0.0,South
+38000000,Kathmandu,kalanki,6.1,14.0,0,Unknown,7.0,4.0,3.0,4.0,East
+70000000,Kathmandu,thulo bharyang,12.25,20.0,0,Unknown,3.0,4.0,2.0,4.0,North West
+41500000,Kathmandu,kalanki,8.25,14.0,0,Unknown,8.0,7.0,3.0,0.0,East
+22500000,Bhaktapur,other,4.0,20.0,0,Unknown,12.0,4.0,,0.0,South
+40100000,Kathmandu,other,4.9375,14.0,0,Unknown,5.0,2.0,2.0,0.0,East
+16500000,Kathmandu,other,3.0,10.0,0,Unknown,5.0,3.0,3.0,1.0,North
+55000000,Kathmandu,dhumbarahi,5.25,20.0,0,Unknown,,,2.0,0.0,West
+26000000,Kathmandu,dhapasi,6.25,15.0,0,Unknown,4.0,3.0,3.0,0.0,West
+33000000,Lalitpur,harisiddhi,7.1,10.0,0,Unknown,8.0,7.0,3.5,2.0,East
+55000000,Kathmandu,hattigauda,7.5,13.0,0,Unknown,4.0,4.0,2.0,2.0,East
+110000000,Kathmandu,pepsicola,11.0,23.0,0,Unknown,,,5.0,12.0,South East
+110000000,Kathmandu,budhanilkantha,17.3,20.0,0,Blacktopped,4.0,6.0,2.5,5.0,South East
+62500000,Kathmandu,budhanilkantha,15.0,13.0,0,Unknown,5.0,4.0,3.0,4.0,West
+35000000,Bhaktapur,other,7.5,18.0,0,Unknown,6.0,3.0,3.0,2.0,North East
+36500000,Kathmandu,budhanilkantha,11.75,18.0,0,Unknown,4.0,5.0,3.0,4.0,South
+26000000,Kathmandu,budhanilkantha,5.0,15.0,0,Unknown,5.0,5.0,,2.0,North East
+11000000,Kathmandu,budhanilkantha,3.5,15.0,0,Unknown,4.0,1.0,,1.0,South
+19000000,Kathmandu,manamaiju,4.0,15.0,0,Unknown,8.0,2.0,,1.0,East
+25000000,Kathmandu,budhanilkantha,5.0,15.0,0,Unknown,5.0,5.0,,2.0,North
+20000000,Kathmandu,baniyatar,5.0,15.0,0,Unknown,12.0,4.0,,2.0,South East
+29000000,Kathmandu,pasikot,5.0,12.0,0,Unknown,7.0,5.0,,2.0,North
+29000000,Lalitpur,bhaisepati,4.25,15.0,0,Unknown,3.0,2.0,,1.0,South
+25000000,Lalitpur,dhapakhel,5.4375,10.0,0,Unknown,6.0,3.0,,2.0,North
+40000000,Lalitpur,other,12.0,10.0,0,Unknown,6.0,4.0,,3.0,East
+18000000,Kathmandu,sitapaila,3.5,13.0,0,Unknown,4.0,2.0,,2.0,South
+23000000,Lalitpur,other,5.625,16.0,0,Unknown,7.0,3.0,,2.0,North East
+35000000,Kathmandu,dhapasi,11.0,20.0,0,Unknown,,,,0.0,East
+35000000,Kathmandu,baluwatar,7.0,20.0,0,Unknown,11.0,6.0,,2.0,East
+29500000,Kathmandu,sitapaila,7.0,20.0,0,Unknown,4.0,3.0,,2.0,West
+21000000,Lalitpur,bhaisepati,4.5,16.0,0,Unknown,10.0,5.0,,2.0,North East
+28000000,Lalitpur,bhaisepati,4.5,13.0,0,Unknown,12.0,5.0,,1.0,North
+11700000,Kathmandu,sitapaila,3.3125,12.0,0,Unknown,,,,0.0,East
+32500000,Kathmandu,other,3.0,25.0,0,Unknown,,,5.0,0.0,East
+140000000,Lalitpur,other,36.0,20.0,0,Unknown,5.0,4.0,4.0,7.0,East
+105000000,Kathmandu,budhanilkantha,32.0,20.0,0,Unknown,4.0,5.0,3.0,7.0,South West
+12000000,Kathmandu,sitapaila,2.5,13.0,0,Unknown,4.0,2.0,2.0,1.0,North East
+27000000,Kathmandu,budhanilkantha,8.0,12.0,0,Unknown,5.0,3.0,2.0,1.0,East
+72500000,Kathmandu,baluwatar,13.0,12.0,0,Unknown,5.0,2.0,3.0,5.0,East
