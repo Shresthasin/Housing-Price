@@ -296,9 +296,9 @@ The application also includes API connection handling and retry logic.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
+git clone https://github.com/Shresthasin/Housing-Price.git
 
-cd YOUR-REPOSITORY
+cd Housing-Price
 ```
 
 ### 2. Create a Virtual Environment
